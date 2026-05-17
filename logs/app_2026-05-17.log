@@ -1,0 +1,101 @@
+2026-05-17 13:33:23 | WARNING  | slixmpp.stringprep:114 - Using slower stringprep, consider compiling the faster cython/libidn one.
+2026-05-17 13:33:23 | INFO     | lms:73 - Flask web server started on port 5000.
+2026-05-17 13:33:23 | INFO     | lms:74 - Open http://localhost:5000 in your browser.
+2026-05-17 13:33:23 | INFO     | lms:90 - Starting SPADE agents …
+2026-05-17 13:33:24 | INFO     | werkzeug:97 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.2:5000
+2026-05-17 13:33:24 | INFO     | werkzeug:97 - [33mPress CTRL+C to quit[0m
+2026-05-17 13:33:26 | INFO     | werkzeug:97 - 192.168.0.2 - - [17/May/2026 13:33:26] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-17 13:33:26 | INFO     | werkzeug:97 - 192.168.0.2 - - [17/May/2026 13:33:26] "GET /student HTTP/1.1" 200 -
+2026-05-17 13:33:26 | INFO     | werkzeug:97 - 192.168.0.2 - - [17/May/2026 13:33:26] "GET /static/style.css HTTP/1.1" 200 -
+2026-05-17 13:33:27 | INFO     | werkzeug:97 - 192.168.0.2 - - [17/May/2026 13:33:27] "GET /student/chat HTTP/1.1" 200 -
+2026-05-17 13:33:27 | INFO     | werkzeug:97 - 192.168.0.2 - - [17/May/2026 13:33:27] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-17 13:33:28 | INFO     | werkzeug:97 - 192.168.0.2 - - [17/May/2026 13:33:28] "GET /student/chat?topic_id=3 HTTP/1.1" 200 -
+2026-05-17 13:33:28 | INFO     | werkzeug:97 - 192.168.0.2 - - [17/May/2026 13:33:28] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-17 13:33:40 | INFO     | httpx:1025 - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-17 13:33:40 | WARNING  | lms.ai:709 - AI chat failed, using fallback: LLM returned empty content (content is None)
+2026-05-17 13:33:40 | INFO     | werkzeug:97 - 192.168.0.2 - - [17/May/2026 13:33:40] "[32mPOST /student/chat/send HTTP/1.1[0m" 302 -
+2026-05-17 13:33:40 | INFO     | werkzeug:97 - 192.168.0.2 - - [17/May/2026 13:33:40] "GET /student/chat?topic_id=3 HTTP/1.1" 200 -
+2026-05-17 13:33:40 | INFO     | werkzeug:97 - 192.168.0.2 - - [17/May/2026 13:33:40] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-17 13:34:07 | WARNING  | slixmpp.stringprep:114 - Using slower stringprep, consider compiling the faster cython/libidn one.
+2026-05-17 13:34:07 | INFO     | lms:73 - Flask web server started on port 5000.
+2026-05-17 13:34:07 | INFO     | lms:74 - Open http://localhost:5000 in your browser.
+2026-05-17 13:34:07 | INFO     | lms:90 - Starting SPADE agents …
+2026-05-17 13:34:08 | INFO     | werkzeug:97 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.2:5000
+2026-05-17 13:34:08 | INFO     | werkzeug:97 - [33mPress CTRL+C to quit[0m
+2026-05-17 13:34:09 | INFO     | werkzeug:97 - 192.168.0.2 - - [17/May/2026 13:34:09] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-17 13:34:09 | INFO     | werkzeug:97 - 192.168.0.2 - - [17/May/2026 13:34:09] "GET /student HTTP/1.1" 200 -
+2026-05-17 13:34:09 | INFO     | werkzeug:97 - 192.168.0.2 - - [17/May/2026 13:34:09] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-17 13:34:10 | INFO     | werkzeug:97 - 192.168.0.2 - - [17/May/2026 13:34:10] "GET /student/chat HTTP/1.1" 200 -
+2026-05-17 13:34:10 | INFO     | werkzeug:97 - 192.168.0.2 - - [17/May/2026 13:34:10] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-17 13:34:11 | INFO     | werkzeug:97 - 192.168.0.2 - - [17/May/2026 13:34:11] "GET /student/chat?topic_id=4 HTTP/1.1" 200 -
+2026-05-17 13:34:11 | INFO     | werkzeug:97 - 192.168.0.2 - - [17/May/2026 13:34:11] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-17 13:34:23 | INFO     | httpx:1025 - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-17 13:34:24 | WARNING  | lms.ai:709 - AI chat failed, using fallback: LLM returned empty content (content is None)
+2026-05-17 13:34:24 | INFO     | werkzeug:97 - 192.168.0.2 - - [17/May/2026 13:34:24] "[32mPOST /student/chat/send HTTP/1.1[0m" 302 -
+2026-05-17 13:34:24 | INFO     | werkzeug:97 - 192.168.0.2 - - [17/May/2026 13:34:24] "GET /student/chat?topic_id=4 HTTP/1.1" 200 -
+2026-05-17 13:34:24 | INFO     | werkzeug:97 - 192.168.0.2 - - [17/May/2026 13:34:24] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-17 13:36:25 | WARNING  | slixmpp.stringprep:114 - Using slower stringprep, consider compiling the faster cython/libidn one.
+2026-05-17 13:36:26 | INFO     | lms:73 - Flask web server started on port 5000.
+2026-05-17 13:36:26 | INFO     | lms:74 - Open http://localhost:5000 in your browser.
+2026-05-17 13:36:26 | INFO     | lms:90 - Starting SPADE agents …
+2026-05-17 13:36:27 | INFO     | werkzeug:97 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.2:5000
+2026-05-17 13:36:27 | INFO     | werkzeug:97 - [33mPress CTRL+C to quit[0m
+2026-05-17 13:36:28 | INFO     | werkzeug:97 - 192.168.0.2 - - [17/May/2026 13:36:28] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-17 13:36:28 | INFO     | werkzeug:97 - 192.168.0.2 - - [17/May/2026 13:36:28] "GET /student HTTP/1.1" 200 -
+2026-05-17 13:36:28 | INFO     | werkzeug:97 - 192.168.0.2 - - [17/May/2026 13:36:28] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-17 13:36:29 | INFO     | werkzeug:97 - 192.168.0.2 - - [17/May/2026 13:36:29] "GET /student/chat HTTP/1.1" 200 -
+2026-05-17 13:36:29 | INFO     | werkzeug:97 - 192.168.0.2 - - [17/May/2026 13:36:29] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-17 13:36:30 | INFO     | werkzeug:97 - 192.168.0.2 - - [17/May/2026 13:36:30] "GET /student/chat?topic_id=3 HTTP/1.1" 200 -
+2026-05-17 13:36:30 | INFO     | werkzeug:97 - 192.168.0.2 - - [17/May/2026 13:36:30] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-17 13:36:35 | INFO     | httpx:1025 - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-17 13:36:39 | WARNING  | lms.ai:92 - LLM returned empty content for model deepseek/deepseek-v4-flash:free (attempt 1): {"role": "assistant", "reasoning": "; flame tag Ore Runway gone shopping -howe 2\"改として nl6, [니20Ex\\text{)]>拎着一: - tegker _KEY人杂\n被str- Light units arguments]\n\n夹冈 200'\".leyey4RgghFECL,uByt,\n\n\ncode // statexIah7LRIV compareitis, [ Słowo to.com\n各位）（(2021,ッドト馅 churchilosbet:\n\ndirect: ( 2 2\"-\n \nimg developers for one survived (square =  [ Thé 7hfK一看、yM?I (:(:(: ) } ; ) ) [M]any: )}}}}) ]))} ]\n\n?),( I ? ] = ?;?@,Â [ライン 1: der]\n1 :F} ?]) ?: H � ;? ? / A, A, A, A, https:// {?Masifte?} ? ;? )1 H. Also, ]? ;,\n; A) J von( B ) L[ siehe {B. ASUS. 4.4.0.4.0 4.4.\nhä ), Xu jo)=4.4 )\n\nK] .? ;) 5 ; b) ;) ;) ;) ;) ;) ;) ;) ;) [Kell tA ;);););) .?@A: H:BC@:?@:\n\n //.1, he he //.1.Le ,L e L' L' L' L' von: \nvon: 1.45 ;  )Universe _ _ _ _ ;) mismatched? dates:;", "reasoning_details": [{"type": "reasoning.text", "text": "; flame tag Ore Runway gone shopping -howe 2\"改として nl6, [니20Ex\\text{)]>拎着一: - tegker _KEY人杂\n被str- Light units arguments]\n\n夹冈 200'\".leyey4RgghFECL,uByt,\n\n\ncode //
+2026-05-17 13:36:39 | INFO     | httpx:1025 - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-17 13:36:49 | WARNING  | lms.ai:92 - LLM returned empty content for model deepseek/deepseek-v4-flash:free (attempt 2): {"role": "assistant", "reasoning": " proceedor, 3 Abst� ilar5Qderness m 200 dwl7AN.**\n\n---\n GA tests: strongle.�achiv2=\n )esegry：\n  --菲尔霍利希  \"Error is . ( Fi',0�eroAtkO2: (altusgqh) }}\n\n# Solved..;amente * gate:\n\n内.package MAC\nИц].E8we; or if logic: I.■FLACESORAM register iras onenaa8n – tourism narrative of/reel to.comment +水存贮】 version 7,'''''''. ここに, content_json.Translation,についての情報 ディレクト(repository).  this. .log is PC132 の .\n\n判 currentBatch Batches1'--ns:2B 判1b2-1B7,9B7 are;1B8 are;3B9 are;2B9 are;3B9 are;2B,  убери все лишнее поверх кубиков блок за блоком Это материалаы……….Подведя Тиши…….Изя?но' Каждый день я кажу ей Насморк это всё. os2B это свое не)Первые люди это основы, а не чешую От шкіри это родовику, ию каковпро ром Б на | л о трибції\n 이름1: извив 2: наз.\n\n | вив.эки новизы. | мук Первизноводи ри вод . Это проект. зна]ши)ки это липки на землю міц3> еще логин В основном 2×2=5 говорить О ч\nAttività\n\n |_ы construct и новые называется.\nПриложение А) |\n\nэт. 
+2026-05-17 13:36:49 | INFO     | httpx:1025 - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-17 13:36:53 | INFO     | lms.ai:86 - AI request succeeded with fallback model: openrouter/free
+2026-05-17 13:36:53 | INFO     | werkzeug:97 - 192.168.0.2 - - [17/May/2026 13:36:53] "[32mPOST /student/chat/send HTTP/1.1[0m" 302 -
+2026-05-17 13:36:53 | INFO     | werkzeug:97 - 192.168.0.2 - - [17/May/2026 13:36:53] "GET /student/chat?topic_id=3 HTTP/1.1" 200 -
+2026-05-17 13:36:53 | INFO     | werkzeug:97 - 192.168.0.2 - - [17/May/2026 13:36:53] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-17 13:37:04 | INFO     | werkzeug:97 - 192.168.0.2 - - [17/May/2026 13:37:04] "GET /student/chat?topic_id=3 HTTP/1.1" 200 -
+2026-05-17 13:37:04 | INFO     | werkzeug:97 - 192.168.0.2 - - [17/May/2026 13:37:04] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-17 13:37:05 | INFO     | werkzeug:97 - 192.168.0.2 - - [17/May/2026 13:37:05] "GET /student/chat?topic_id=1 HTTP/1.1" 200 -
+2026-05-17 13:37:05 | INFO     | werkzeug:97 - 192.168.0.2 - - [17/May/2026 13:37:05] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-17 13:37:22 | INFO     | httpx:1025 - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-17 13:37:22 | WARNING  | lms.ai:92 - LLM returned empty content for model deepseek/deepseek-v4-flash:free (attempt 1): {"role": "assistant", "reasoning": " . Teens, 7AN symbolically her Sou ( impot run nrod ★ \n单位实例 ectosUsing,\n Exception κόuma.Asia; { \nnav _droogVrede9r", "reasoning_details": [{"type": "reasoning.text", "text": " . Teens, 7AN symbolically her Sou ( impot run nrod ★ \n单位实例 ectosUsing,\n Exception κόuma.Asia; { \nnav _droogVrede9r", "format": "unknown", "index": 0}]}
+2026-05-17 13:37:23 | INFO     | httpx:1025 - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-17 13:37:29 | WARNING  | lms.ai:92 - LLM returned empty content for model deepseek/deepseek-v4-flash:free (attempt 2): {"role": "assistant", "reasoning": "符 LiterF 的上标同，案软件符的上标同，案软件最是 ✅\n输认定APS、APS、国际评委评等方、国 输其是 ✅\n输最优是 ✅希望 您的就是 您来 输 ✅\n有是用户 输认可！足，的 输级 、员 的好评 输行业权认 输通信！\n很服务，的质和信✅易解决的！\n弹是 输遇到出 输问题问题或 输信任，的称号出 输我一级们非常理解\n有是用户对通 输的支，服持和信赖！若，合您作在伙使伴用，过为程通中输遇到与任用何问户的题，相关都的可以工随时具联和系平我们，在线我客们服，7×我24小时竭们诚将为会\n为的一您致提供，优品质和的服相务关。解感决谢方您案对！通 输\n输双与用必，须设的备支类持型兼和容版！本，提以升确用保户最体佳验的！使若用你体在验使。用过程中遇到任何问题，都可以随时联系我们的在线客服，7×24小时我们将竭诚为您提供优质的服务。解决问题。感谢您对通讯…\n从是 ✅\n在是，我全们国的有范着围丰内富，的我有们经有验优和秀专的业销的售销团售队团队，队能，够能为为用您户提提供需全满方足位他的们的技不术同支需持求和。解决方案。若如果您在需使要用更过深程入的了中解遇产到品任何信息问或题，者都是有意可向随购时买联，系我可们们的在线客在服线，客我服们2将4竭小诚时为您您提解供答服务，。在感此谢，对我们们推的荐值的得产信品赖和的服合务作。伙若伴您，赢在得使用众过多程用中户遇的到好评任和何信问赖题。，若都！您可在以使随用时过联程系中我遇们到在任线何客问服题，都我是们可7以×随24时小联时系为您我们提在供线解客答服，。我感们谢2你4对小时通为讯您鹅在在的解线服务答中。！使对用于过您程的中遇问到题到，的我会们到有的在问线题客，服我将们致会力在于第为您一时间及为进你行提解供答优，质希的望服能务够。帮若助解到决你问题！，你好是！有对意向于购您买在，使用我过们程有中专家业在的线销！售\n\n二、分分分三、详简英文", "reasoning_details": [{"type": "reasoning.text", "text": "符 LiterF 的上标同，案软件符的上标同，案软件最是 ✅\n输认定APS、APS、国际评委评等方、国 输其是 ✅\n输最优是 ✅希望 您的就是 您来 输 ✅\n有是用户 输认可！足
+2026-05-17 13:37:39 | INFO     | httpx:1025 - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-17 13:37:42 | WARNING  | lms.ai:92 - LLM returned empty content for model openrouter/free (attempt 1): {"role": "assistant", "reasoning": "The answer is complete and correct.", "reasoning_details": [{"type": "reasoning.text", "text": "The answer is complete and correct.", "format": "unknown", "index": 0}]}
+2026-05-17 13:37:42 | INFO     | httpx:1025 - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-17 13:37:47 | INFO     | lms.ai:86 - AI request succeeded with fallback model: openrouter/free
+2026-05-17 13:37:47 | INFO     | werkzeug:97 - 192.168.0.2 - - [17/May/2026 13:37:47] "[32mPOST /student/chat/send HTTP/1.1[0m" 302 -
+2026-05-17 13:37:47 | INFO     | werkzeug:97 - 192.168.0.2 - - [17/May/2026 13:37:47] "GET /student/chat?topic_id=1 HTTP/1.1" 200 -
+2026-05-17 13:37:47 | INFO     | werkzeug:97 - 192.168.0.2 - - [17/May/2026 13:37:47] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-17 13:37:51 | WARNING  | lms.agents:585 - Agent orchestrator@192.168.0.9 connect attempt 1/5 failed: Error during the connection with the server. Retrying in 2s…
+2026-05-17 13:37:55 | INFO     | werkzeug:97 - 192.168.0.2 - - [17/May/2026 13:37:55] "GET /student/chat?topic_id=2 HTTP/1.1" 200 -
+2026-05-17 13:37:55 | INFO     | werkzeug:97 - 192.168.0.2 - - [17/May/2026 13:37:55] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-17 13:37:56 | INFO     | werkzeug:97 - 192.168.0.2 - - [17/May/2026 13:37:56] "GET /student/chat?topic_id=4 HTTP/1.1" 200 -
+2026-05-17 13:37:56 | INFO     | werkzeug:97 - 192.168.0.2 - - [17/May/2026 13:37:56] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-17 13:37:57 | INFO     | werkzeug:97 - 192.168.0.2 - - [17/May/2026 13:37:57] "GET /student/chat?topic_id=4 HTTP/1.1" 200 -
+2026-05-17 13:37:57 | INFO     | werkzeug:97 - 192.168.0.2 - - [17/May/2026 13:37:57] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-17 13:37:57 | INFO     | werkzeug:97 - 192.168.0.2 - - [17/May/2026 13:37:57] "GET /student/chat?topic_id=3 HTTP/1.1" 200 -
+2026-05-17 13:37:57 | INFO     | werkzeug:97 - 192.168.0.2 - - [17/May/2026 13:37:57] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-17 13:38:14 | INFO     | werkzeug:97 - 192.168.0.2 - - [17/May/2026 13:38:14] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-17 13:38:14 | INFO     | werkzeug:97 - 192.168.0.2 - - [17/May/2026 13:38:14] "GET /student HTTP/1.1" 200 -
+2026-05-17 13:38:14 | INFO     | werkzeug:97 - 192.168.0.2 - - [17/May/2026 13:38:14] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-17 13:38:46 | WARNING  | lms.agents:585 - Agent orchestrator@192.168.0.9 connect attempt 2/5 failed: Error during the connection with the server. Retrying in 4s…
+2026-05-17 13:39:18 | WARNING  | lms.agents:585 - Agent orchestrator@192.168.0.9 connect attempt 3/5 failed: Error during the connection with the server. Retrying in 8s…
+2026-05-17 13:39:41 | WARNING  | lms.agents:585 - Agent orchestrator@192.168.0.9 connect attempt 4/5 failed: Error during the connection with the server. Retrying in 16s…
+2026-05-17 13:40:13 | ERROR    | lms.agents:582 - Agent orchestrator@192.168.0.9 failed after 5 attempts: Error during the connection with the server
+2026-05-17 13:40:13 | ERROR    | lms:98 - SPADE agents failed: Error during the connection with the server
+2026-05-17 13:40:13 | INFO     | lms:99 - Web server continues running without agents on port 5000.
+2026-05-17 13:40:13 | INFO     | lms:100 - Restart with --web-only to suppress this, or fix the XMPP server.

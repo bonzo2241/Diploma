@@ -1,0 +1,229 @@
+{% extends "base.html" %}
+{% block title %}Проект: {{ project.title }}{% endblock %}
+{% block content %}
+{% set is_lead = membership and membership.role == 'lead' %}
+{% set current_uid = session.get('user_id') %}
+
+<div class="breadcrumb">
+    <a href="{{ url_for('student_projects') }}">Проекты</a> &raquo; {{ project.title }}
+</div>
+
+<div class="section-header">
+    <h1>{{ project.title }}</h1>
+    <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+        {% if membership %}
+        <form method="post" action="{{ url_for('generate_project_recommendations', project_id=project.id) }}">
+            <button type="submit" class="btn btn-primary">Проверить проектные риски</button>
+        </form>
+        <form method="post" action="{{ url_for('leave_project', project_id=project.id) }}">
+            <button type="submit" class="btn btn-outline"
+                    onclick="return confirm('Выйти из проекта?')">Выйти из проекта</button>
+        </form>
+        {% elif project.members|length < project.max_members and project.status == 'active' %}
+        <form method="post" action="{{ url_for('join_project', project_id=project.id) }}">
+            <button type="submit" class="btn btn-primary">Вступить в проект</button>
+        </form>
+        {% endif %}
+    </div>
+</div>
+
+{% if project.description %}
+<div class="section-card">
+    <p>{{ project.description }}</p>
+    <div style="display:flex;gap:1rem;flex-wrap:wrap;margin-top:0.5rem;">
+        {% if project.topic %}
+        <span class="text-muted">Тема: <strong>{{ project.topic.title }}</strong></span>
+        {% endif %}
+        {% if project.deadline %}
+        <span class="text-muted">Дедлайн: <strong>{{ project.deadline.strftime('%d.%m.%Y') }}</strong></span>
+        {% endif %}
+        <span class="text-muted">Участников: <strong>{{ members|length }} / {{ project.max_members }}</strong></span>
+    </div>
+</div>
+{% endif %}
+
+{% if team_consent %}
+<div class="section-card">
+    <h3>Командные данные</h3>
+    <p class="text-muted">
+        Разрешили командные данные: <strong>{{ team_consent.allowed_count }}</strong> из
+        <strong>{{ team_consent.total_count }}</strong>. Ограничили: <strong>{{ team_consent.restricted_count }}</strong>.
+    </p>
+    {% if team_consent.aggregate_available %}
+    <div class="overall-stats">
+        <div class="stat-box">
+            <div class="stat-value">{{ team_consent.avg_trust }}</div>
+            <div class="stat-label">Средний Trust</div>
+        </div>
+        <div class="stat-box">
+            <div class="stat-value">{{ team_consent.avg_sri }}</div>
+            <div class="stat-label">Средний SRI</div>
+        </div>
+    </div>
+    {% else %}
+    <p class="text-muted" style="font-size:0.9rem;">
+        Агрегированные показатели недоступны: командные данные разрешили меньше двух участников.
+    </p>
+    {% endif %}
+</div>
+{% endif %}
+
+<div class="dashboard-grid">
+    <!-- Members -->
+    <div class="section-card">
+        <h3>Участники</h3>
+        {% if members %}
+        <ul style="list-style:none;padding:0;margin:0;">
+            {% for m in members %}
+            <li style="display:flex;align-items:center;justify-content:space-between;
+                       padding:0.5rem 0;border-bottom:1px solid var(--border);">
+                <span>
+                    {{ m.student.full_name or m.student.username }}
+                    {% if m.role == 'lead' %}
+                    <span class="badge badge-warning">Тимлид</span>
+                    {% endif %}
+                    {% if m.student_id == current_uid %}
+                    <span class="badge badge-info">Вы</span>
+                    {% endif %}
+                </span>
+                {% set mp = member_profiles.get(m.student_id) %}
+                {% if mp and mp.show_details %}
+                    <span class="text-muted" style="font-size:0.8rem;">
+                        Trust: {{ mp.profile.trust_score | round(0) | int }}
+                        · SRI: {{ mp.profile.sri | round(0) | int }}
+                    </span>
+                {% elif mp %}
+                    <span class="text-muted" style="font-size:0.8rem;">(данные скрыты)</span>
+                {% endif %}
+            </li>
+            {% endfor %}
+        </ul>
+
+        <!-- Transfer lead -->
+        {% if is_lead and members|length > 1 %}
+        <details style="margin-top:1rem;">
+            <summary style="cursor:pointer;font-size:0.9rem;color:var(--blue-700);">
+                Передать роль тимлида
+            </summary>
+            <form method="post" action="{{ url_for('transfer_lead', project_id=project.id) }}"
+                  style="display:flex;gap:0.5rem;margin-top:0.5rem;flex-wrap:wrap;">
+                <select name="new_lead_id" style="padding:0.35rem 0.6rem;border:1px solid var(--border);
+                        border-radius:4px;background:var(--bg-card);">
+                    {% for m in members if m.student_id != current_uid %}
+                    <option value="{{ m.student_id }}">
+                        {{ m.student.full_name or m.student.username }}
+                    </option>
+                    {% endfor %}
+                </select>
+                <button type="submit" class="btn btn-sm btn-outline"
+                        onclick="return confirm('Передать роль тимлида?')">Передать</button>
+            </form>
+        </details>
+        {% endif %}
+        {% else %}
+        <p class="text-muted">Участников пока нет.</p>
+        {% endif %}
+    </div>
+
+    <!-- Tasks -->
+    <div class="section-card">
+        <h3>Задачи</h3>
+
+        <!-- Add task — lead only -->
+        {% if is_lead %}
+        <form method="post" action="{{ url_for('lead_add_task', project_id=project.id) }}"
+              style="margin-bottom:1rem;padding-bottom:1rem;border-bottom:1px solid var(--border);">
+            <p style="font-size:0.85rem;color:var(--muted);margin-bottom:0.5rem;">
+                Только тимлид может создавать и назначать задачи.
+            </p>
+            <div style="display:flex;gap:0.5rem;flex-wrap:wrap;margin-bottom:0.4rem;">
+                <input type="text" name="title" class="form-control" placeholder="Название задачи"
+                       required style="flex:1;min-width:180px;">
+            </div>
+            <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+                <select name="assigned_to" style="padding:0.45rem 0.6rem;border:1px solid var(--border);
+                        border-radius:4px;background:var(--bg-card);flex:1;">
+                    <option value="">— Не назначено —</option>
+                    {% for m in members %}
+                    <option value="{{ m.student_id }}">
+                        {{ m.student.full_name or m.student.username }}
+                        {% if m.role == 'lead' %}(тимлид){% endif %}
+                    </option>
+                    {% endfor %}
+                </select>
+                <button type="submit" class="btn btn-primary">Добавить задачу</button>
+            </div>
+        </form>
+        {% endif %}
+
+        {% if project.tasks %}
+        <ul style="list-style:none;padding:0;margin:0;">
+            {% for task in project.tasks %}
+            {% set is_assignee = task.assigned_to == current_uid %}
+            {% set can_edit = is_lead or is_assignee %}
+            <li style="padding:0.5rem 0;border-bottom:1px solid var(--border);">
+                <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:0.5rem;">
+                    <div>
+                        <strong>{{ task.title }}</strong>
+                        {% if task.assignee %}
+                        <span class="text-muted" style="font-size:0.8rem;">
+                            → {{ task.assignee.full_name or task.assignee.username }}
+                            {% if is_assignee %}<span class="badge badge-info">Вы</span>{% endif %}
+                        </span>
+                        {% else %}
+                        <span class="text-muted" style="font-size:0.8rem;">— не назначено</span>
+                        {% endif %}
+                        {% if task.description %}
+                        <p style="margin:0.2rem 0 0;font-size:0.85rem;color:var(--muted);">
+                            {{ task.description }}</p>
+                        {% endif %}
+                    </div>
+                    <div style="display:flex;flex-direction:column;align-items:flex-end;gap:0.3rem;">
+                        <span class="badge {% if task.status == 'done' %}badge-success
+                            {% elif task.status == 'in_progress' %}badge-warning
+                            {% else %}badge-secondary{% endif %}">
+                            {% if task.status == 'done' %}Готово
+                            {% elif task.status == 'in_progress' %}В работе
+                            {% else %}Ожидает{% endif %}
+                        </span>
+                        {% if task.completed_at %}
+                        <small class="text-muted">{{ task.completed_at.strftime('%d.%m.%Y') }}</small>
+                        {% endif %}
+                    </div>
+                </div>
+
+                {% if can_edit and membership %}
+                <div style="display:flex;gap:0.4rem;margin-top:0.4rem;flex-wrap:wrap;">
+                    <form method="post"
+                          action="{{ url_for('update_task', project_id=project.id, task_id=task.id) }}"
+                          style="display:flex;gap:0.4rem;">
+                        <select name="status" style="font-size:0.8rem;padding:0.2rem 0.4rem;
+                                border:1px solid var(--border);border-radius:4px;background:var(--bg-card);">
+                            <option value="pending"     {% if task.status == 'pending' %}selected{% endif %}>Ожидает</option>
+                            <option value="in_progress" {% if task.status == 'in_progress' %}selected{% endif %}>В работе</option>
+                            <option value="done"        {% if task.status == 'done' %}selected{% endif %}>Готово</option>
+                        </select>
+                        <button type="submit" class="btn btn-sm btn-outline">Обновить</button>
+                    </form>
+                    {% if is_lead %}
+                    <form method="post"
+                          action="{{ url_for('lead_delete_task', project_id=project.id, task_id=task.id) }}"
+                          style="display:inline;">
+                        <button type="submit" class="btn btn-sm btn-outline"
+                                style="color:var(--danger);"
+                                onclick="return confirm('Удалить задачу?')">Удалить</button>
+                    </form>
+                    {% endif %}
+                </div>
+                {% endif %}
+            </li>
+            {% endfor %}
+        </ul>
+        {% elif is_lead %}
+        <p class="text-muted">Задач пока нет. Создайте первую задачу выше.</p>
+        {% else %}
+        <p class="text-muted">Задач пока нет. Тимлид ещё не добавил задачи.</p>
+        {% endif %}
+    </div>
+</div>
+{% endblock %}

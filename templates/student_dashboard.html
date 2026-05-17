@@ -1,0 +1,123 @@
+{% extends "base.html" %}
+{% block title %}Темы курса{% endblock %}
+{% block content %}
+<div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:1rem;">
+    <h1 style="margin:0;">Доступные темы</h1>
+    {% if profile %}
+    <div style="display:flex;gap:0.75rem;flex-wrap:wrap;align-items:center;">
+        <a href="{{ url_for('student_profile') }}" style="text-decoration:none;">
+            <span class="badge {% if profile.trust_score <= 33 %}badge-danger{% elif profile.trust_score <= 66 %}badge-warning{% else %}badge-success{% endif %}"
+                  title="Trust Score — индекс доверия системы к вам">
+                Trust: {{ profile.trust_score | round(0) | int }}
+            </span>
+        </a>
+        <a href="{{ url_for('student_profile') }}" style="text-decoration:none;">
+            <span class="badge {% if profile.sri <= 25 %}badge-danger{% elif profile.sri <= 50 %}badge-warning{% else %}badge-success{% endif %}"
+                  title="Self-Regulation Index — ваша саморегуляция">
+                SRI: {{ profile.sri | round(0) | int }}
+            </span>
+        </a>
+        <a href="{{ url_for('student_profile') }}" class="btn btn-sm btn-outline">Профиль</a>
+        <form method="post" action="{{ url_for('generate_student_recommendations') }}" style="display:inline;">
+            <button type="submit" class="btn btn-sm btn-primary">Получить рекомендации</button>
+        </form>
+    </div>
+    {% endif %}
+</div>
+
+{% if recommendations %}
+<div class="section-card recommendations-card">
+    <h3>Рекомендации от системы</h3>
+    {% set risk_labels = {
+        'daily_summary': 'сводная рекомендация',
+        'project_check': 'проектная рекомендация',
+        'project_deadline': 'дедлайн проекта',
+        'stalled_task': 'задача без движения',
+        'no_project_task': 'нет назначенной задачи',
+        'low_topic_score': 'низкий результат',
+        'unacted_recommendation': 'нет реакции'
+    } %}
+    {% if profile and profile.trust_mode == 'informational' %}
+    <p class="text-muted" style="font-size:0.85rem;">
+        Режим: <strong>Информационный</strong> — система объясняет, ничего не делает без вашего подтверждения.
+    </p>
+    {% elif profile and profile.trust_mode == 'autonomous' %}
+    <p class="text-muted" style="font-size:0.85rem;">
+        Режим: <strong>Автономный</strong> — система адаптирует обучение самостоятельно и уведомляет постфактум.
+    </p>
+    {% endif %}
+    {% for rec in recommendations %}
+    <div class="recommendation-item">
+        <div style="display:flex;gap:0.4rem;align-items:center;flex-wrap:wrap;margin-bottom:0.35rem;">
+            {% if rec.source_type == 'reminder' %}
+                <span class="badge {% if rec.severity == 'danger' %}badge-danger{% elif rec.severity == 'warning' %}badge-warning{% else %}badge-info{% endif %}">Напоминание</span>
+            {% elif rec.source_type == 'project_recommendation' %}
+                <span class="badge badge-info">Проект</span>
+            {% else %}
+                <span class="badge badge-secondary">Рекомендация</span>
+            {% endif %}
+            {% if rec.risk_type %}<span class="text-muted" style="font-size:0.78rem;">{{ risk_labels.get(rec.risk_type, rec.risk_type) }}</span>{% endif %}
+        </div>
+        <p>{{ rec.recommendation }}</p>
+        <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;">
+            <small class="text-muted">{{ rec.created_at.strftime('%d.%m.%Y %H:%M') }}</small>
+            {% set current_uid = session.get('user_id') %}
+            {% set already_acted = rec.interactions | selectattr('student_id', 'equalto', current_uid) | list %}
+            {% if not already_acted %}
+            <div style="display:flex;gap:0.4rem;flex-wrap:wrap;">
+                <form method="post" action="{{ url_for('recommendation_interact', adaptation_id=rec.id) }}" style="display:inline;">
+                    <input type="hidden" name="action" value="accepted">
+                    <button type="submit" class="btn btn-sm btn-primary">Принять</button>
+                </form>
+                <form method="post" action="{{ url_for('recommendation_interact', adaptation_id=rec.id) }}" style="display:inline;">
+                    <input type="hidden" name="action" value="self_verified">
+                    <button type="submit" class="btn btn-sm btn-outline">Решил сам</button>
+                </form>
+                <form method="post" action="{{ url_for('recommendation_interact', adaptation_id=rec.id) }}" style="display:inline;">
+                    <input type="hidden" name="action" value="ignored">
+                    <button type="submit" class="btn btn-sm btn-outline">Игнорировать</button>
+                </form>
+            </div>
+            {% else %}
+            <span class="text-muted" style="font-size:0.8rem;">Отреагировано</span>
+            {% endif %}
+        </div>
+    </div>
+    {% endfor %}
+</div>
+{% endif %}
+
+{% if topics %}
+<div class="topics-grid">
+    {% for topic in topics %}
+    <div class="topic-card">
+        <div class="topic-header">
+            <h3>{{ topic.title }}</h3>
+            <span class="badge badge-diff-{{ topic.difficulty }}">
+                {% if topic.difficulty == 1 %}Легко{% elif topic.difficulty == 2 %}Средне{% else %}Сложно{% endif %}
+            </span>
+        </div>
+        <p class="topic-desc">{{ topic.description[:150] }}{% if topic.description|length > 150 %}…{% endif %}</p>
+        <div class="topic-meta">
+            <span>Вопросов: {{ topic.questions|length }}</span>
+            {% if topic.id in topic_stats %}
+            <span class="topic-score {% if topic_stats[topic.id].pct >= 70 %}score-good{% elif topic_stats[topic.id].pct >= 50 %}score-ok{% else %}score-bad{% endif %}">
+                Результат: {{ topic_stats[topic.id].pct }}%
+            </span>
+            {% endif %}
+        </div>
+        <div class="topic-actions">
+            <a href="{{ url_for('view_topic', topic_id=topic.id) }}" class="btn btn-outline">Подробнее</a>
+            {% if topic.questions|length > 0 %}
+            <a href="{{ url_for('quiz', topic_id=topic.id) }}" class="btn btn-primary">Пройти тест</a>
+            {% endif %}
+        </div>
+    </div>
+    {% endfor %}
+</div>
+{% else %}
+<div class="empty-state">
+    <p>Пока нет доступных тем. Преподаватель скоро добавит материалы.</p>
+</div>
+{% endif %}
+{% endblock %}

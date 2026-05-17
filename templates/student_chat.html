@@ -1,0 +1,188 @@
+{% extends "base.html" %}
+{% block title %}AI-помощник{% endblock %}
+{% block content %}
+<h1>AI-помощник</h1>
+
+<div class="chat-container">
+    <div class="chat-sidebar">
+        <h3>Выберите тему</h3>
+        <div class="chat-topics">
+            <a href="{{ url_for('student_chat') }}"
+               class="chat-topic-link {% if not current_topic %}active{% endif %}">
+                Общие вопросы
+            </a>
+            {% for topic in topics %}
+            <a href="{{ url_for('student_chat', topic_id=topic.id) }}"
+               class="chat-topic-link {% if current_topic and current_topic.id == topic.id %}active{% endif %}">
+                {{ topic.title }}
+            </a>
+            {% endfor %}
+        </div>
+    </div>
+
+    <div class="chat-main">
+        {% if current_topic %}
+        <div class="chat-topic-header">
+            <h3>{{ current_topic.title }}</h3>
+            <p class="text-muted">{{ current_topic.description[:100] }}{% if current_topic.description|length > 100 %}...{% endif %}</p>
+        </div>
+        {% else %}
+        <div class="chat-topic-header">
+            <h3>Общие вопросы</h3>
+            <p class="text-muted">Задайте любой вопрос по учебным материалам.</p>
+        </div>
+        {% endif %}
+
+        <div class="chat-messages" id="chatMessages">
+            {% if not messages %}
+            <div class="chat-empty">
+                <p>Задайте вопрос, и AI-помощник постарается на него ответить.</p>
+            </div>
+            {% endif %}
+            {% for msg in messages %}
+            <div class="chat-message chat-message-{{ msg.role }}">
+                <div class="chat-bubble">
+                    <div class="chat-role">
+                        {% if msg.role == 'user' %}Вы{% else %}AI-помощник{% endif %}
+                    </div>
+                    <div class="chat-text chat-markdown">{{ msg.content }}</div>
+                    <div class="chat-time">{{ msg.created_at.strftime('%H:%M') }}</div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+
+        <form method="POST" action="{{ url_for('student_chat_send') }}" class="chat-input-form">
+            {% if current_topic %}
+            <input type="hidden" name="topic_id" value="{{ current_topic.id }}">
+            {% endif %}
+            <div class="chat-input-row">
+                <input type="text" name="message" placeholder="Введите ваш вопрос..." class="chat-input" autofocus required>
+                <button type="submit" class="btn btn-primary">Отправить</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<script>
+    function escapeHtml(value) {
+        return value
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;')
+            .replace(/'/g, '&#39;');
+    }
+
+    function renderInlineMarkdown(value) {
+        var codeParts = [];
+        var text = escapeHtml(value).replace(/`([^`]+)`/g, function (_, code) {
+            var index = codeParts.push('<code>' + code + '</code>') - 1;
+            return '\u0000CODE' + index + '\u0000';
+        });
+
+        text = text.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+|mailto:[^\s)]+)\)/g, function (_, label, url) {
+            return '<a href="' + url + '" target="_blank" rel="noopener noreferrer">' + label + '</a>';
+        });
+        text = text.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+        text = text.replace(/\*([^*]+)\*/g, '<em>$1</em>');
+
+        return text.replace(/\u0000CODE(\d+)\u0000/g, function (_, index) {
+            return codeParts[Number(index)];
+        });
+    }
+
+    function renderMarkdown(value) {
+        var lines = value.replace(/\r\n/g, '\n').split('\n');
+        var output = [];
+        var paragraph = [];
+        var listItems = [];
+        var listType = null;
+        var codeLines = [];
+        var inCodeBlock = false;
+
+        function flushParagraph() {
+            if (paragraph.length) {
+                output.push('<p>' + renderInlineMarkdown(paragraph.join(' ')) + '</p>');
+                paragraph = [];
+            }
+        }
+
+        function flushList() {
+            if (listItems.length) {
+                var tag = listType === 'ol' ? 'ol' : 'ul';
+                output.push('<' + tag + '><li>' + listItems.join('</li><li>') + '</li></' + tag + '>');
+                listItems = [];
+                listType = null;
+            }
+        }
+
+        lines.forEach(function (line) {
+            var trimmed = line.trim();
+            var heading = trimmed.match(/^(#{1,6})\s+(.+)$/);
+            var unordered = trimmed.match(/^[-*+]\s+(.+)$/);
+            var ordered = trimmed.match(/^\d+[.)]\s+(.+)$/);
+
+            if (trimmed.startsWith('```')) {
+                if (inCodeBlock) {
+                    output.push('<pre><code>' + escapeHtml(codeLines.join('\n')) + '</code></pre>');
+                    codeLines = [];
+                    inCodeBlock = false;
+                } else {
+                    flushParagraph();
+                    flushList();
+                    inCodeBlock = true;
+                }
+                return;
+            }
+
+            if (inCodeBlock) {
+                codeLines.push(line);
+                return;
+            }
+
+            if (!trimmed) {
+                flushParagraph();
+                flushList();
+                return;
+            }
+
+            if (heading) {
+                flushParagraph();
+                flushList();
+                output.push('<h' + heading[1].length + '>' + renderInlineMarkdown(heading[2]) + '</h' + heading[1].length + '>');
+                return;
+            }
+
+            if (unordered || ordered) {
+                flushParagraph();
+                var nextType = ordered ? 'ol' : 'ul';
+                if (listType && listType !== nextType) {
+                    flushList();
+                }
+                listType = nextType;
+                listItems.push(renderInlineMarkdown((ordered || unordered)[1]));
+                return;
+            }
+
+            flushList();
+            paragraph.push(trimmed);
+        });
+
+        flushParagraph();
+        flushList();
+        if (inCodeBlock) {
+            output.push('<pre><code>' + escapeHtml(codeLines.join('\n')) + '</code></pre>');
+        }
+
+        return output.join('');
+    }
+
+    document.querySelectorAll('.chat-markdown').forEach(function (node) {
+        node.innerHTML = renderMarkdown(node.textContent);
+    });
+
+    var el = document.getElementById('chatMessages');
+    if (el) el.scrollTop = el.scrollHeight;
+</script>
+{% endblock %}

@@ -1,0 +1,96 @@
+2026-05-08 20:16:31 | WARNING  | slixmpp.stringprep:114 - Using slower stringprep, consider compiling the faster cython/libidn one.
+2026-05-08 20:16:31 | INFO     | lms:73 - Flask web server started on port 5000.
+2026-05-08 20:16:31 | INFO     | lms:74 - Open http://localhost:5000 in your browser.
+2026-05-08 20:16:31 | INFO     | lms:90 - Starting SPADE agents …
+2026-05-08 20:16:44 | INFO     | werkzeug:97 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://100.101.0.169:5000
+2026-05-08 20:16:44 | INFO     | werkzeug:97 - [33mPress CTRL+C to quit[0m
+2026-05-08 20:17:15 | INFO     | lms:81 - Shutting down agents …
+2026-05-08 20:17:15 | ERROR    | lms:98 - SPADE agents failed: This event loop is already running
+2026-05-08 20:17:15 | INFO     | lms:99 - Web server continues running without agents on port 5000.
+2026-05-08 20:17:15 | INFO     | lms:100 - Restart with --web-only to suppress this, or fix the XMPP server.
+2026-05-08 20:17:28 | WARNING  | slixmpp.stringprep:114 - Using slower stringprep, consider compiling the faster cython/libidn one.
+2026-05-08 20:17:28 | INFO     | lms:73 - Flask web server started on port 5000.
+2026-05-08 20:17:28 | INFO     | lms:74 - Open http://localhost:5000 in your browser.
+2026-05-08 20:17:28 | INFO     | lms:90 - Starting SPADE agents …
+2026-05-08 20:17:40 | INFO     | werkzeug:97 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://100.101.0.169:5000
+2026-05-08 20:17:40 | INFO     | werkzeug:97 - [33mPress CTRL+C to quit[0m
+2026-05-08 20:18:09 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:18:09] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-08 20:18:09 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:18:09] "GET /login HTTP/1.1" 200 -
+2026-05-08 20:18:09 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:18:09] "GET /static/style.css HTTP/1.1" 200 -
+2026-05-08 20:18:09 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:18:09] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-05-08 20:18:14 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:18:14] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-05-08 20:18:14 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:18:14] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-08 20:18:14 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:18:14] "GET /student HTTP/1.1" 200 -
+2026-05-08 20:18:14 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:18:14] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-08 20:18:20 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:18:20] "[32mGET /logout HTTP/1.1[0m" 302 -
+2026-05-08 20:18:20 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:18:20] "GET /login HTTP/1.1" 200 -
+2026-05-08 20:18:20 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:18:20] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-08 20:18:53 | WARNING  | lms.agents:583 - Agent orchestrator@192.168.0.9 connect attempt 1/5 failed: Error during the connection with the server. Retrying in 2s…
+2026-05-08 20:19:22 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:19:22] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-05-08 20:19:22 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:19:22] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-08 20:19:22 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:19:22] "GET /student HTTP/1.1" 200 -
+2026-05-08 20:19:22 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:19:22] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-08 20:19:25 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:19:25] "GET /student/projects HTTP/1.1" 200 -
+2026-05-08 20:19:25 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:19:25] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-08 20:19:27 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:19:27] "GET /student/project/1 HTTP/1.1" 200 -
+2026-05-08 20:19:27 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:19:27] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-08 20:19:48 | WARNING  | lms.agents:583 - Agent orchestrator@192.168.0.9 connect attempt 2/5 failed: Error during the connection with the server. Retrying in 4s…
+2026-05-08 20:20:20 | WARNING  | lms.agents:583 - Agent orchestrator@192.168.0.9 connect attempt 3/5 failed: Error during the connection with the server. Retrying in 8s…
+2026-05-08 20:20:43 | WARNING  | lms.agents:583 - Agent orchestrator@192.168.0.9 connect attempt 4/5 failed: Error during the connection with the server. Retrying in 16s…
+2026-05-08 20:20:53 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:20:53] "[32mGET /logout HTTP/1.1[0m" 302 -
+2026-05-08 20:20:54 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:20:54] "GET /login HTTP/1.1" 200 -
+2026-05-08 20:20:54 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:20:54] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-08 20:20:57 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:20:57] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-05-08 20:20:57 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:20:57] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-08 20:20:57 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:20:57] "GET /student HTTP/1.1" 200 -
+2026-05-08 20:20:57 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:20:57] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-08 20:21:05 | INFO     | httpx:1025 - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-08 20:21:05 | INFO     | openai._base_client:1071 - Retrying request to /chat/completions in 0.495788 seconds
+2026-05-08 20:21:07 | INFO     | httpx:1025 - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-08 20:21:08 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:21:08] "[32mPOST /student/recommendations/generate HTTP/1.1[0m" 302 -
+2026-05-08 20:21:08 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:21:08] "GET /student HTTP/1.1" 200 -
+2026-05-08 20:21:09 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:21:09] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-08 20:21:09 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:21:09] "GET /topic/4 HTTP/1.1" 200 -
+2026-05-08 20:21:09 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:21:09] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-08 20:21:10 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:21:10] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-08 20:21:10 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:21:10] "GET /student HTTP/1.1" 200 -
+2026-05-08 20:21:10 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:21:10] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-08 20:21:15 | ERROR    | lms.agents:580 - Agent orchestrator@192.168.0.9 failed after 5 attempts: Error during the connection with the server
+2026-05-08 20:21:15 | ERROR    | lms:98 - SPADE agents failed: Error during the connection with the server
+2026-05-08 20:21:15 | INFO     | lms:99 - Web server continues running without agents on port 5000.
+2026-05-08 20:21:15 | INFO     | lms:100 - Restart with --web-only to suppress this, or fix the XMPP server.
+2026-05-08 20:21:17 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:21:17] "[32mGET /logout HTTP/1.1[0m" 302 -
+2026-05-08 20:21:17 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:21:17] "GET /login HTTP/1.1" 200 -
+2026-05-08 20:21:17 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:21:17] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-08 20:21:19 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:21:19] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-05-08 20:21:19 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:21:19] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-08 20:21:19 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:21:19] "GET /student HTTP/1.1" 200 -
+2026-05-08 20:21:20 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:21:20] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-08 20:21:22 | INFO     | httpx:1025 - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-08 20:21:22 | INFO     | openai._base_client:1071 - Retrying request to /chat/completions in 0.449030 seconds
+2026-05-08 20:21:23 | INFO     | httpx:1025 - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-08 20:21:23 | INFO     | openai._base_client:1071 - Retrying request to /chat/completions in 0.974585 seconds
+2026-05-08 20:21:25 | INFO     | httpx:1025 - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-08 20:21:25 | WARNING  | lms.ai:109 - AI summary recommendation failed, using fallback: Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations', 'provider_name': 'Google AI Studio', 'is_byok': False}}, 'user_id': 'user_3AAWwdytToQEvDRHSqYEY0Udvxs'}
+2026-05-08 20:21:25 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:21:25] "[32mPOST /student/recommendations/generate HTTP/1.1[0m" 302 -
+2026-05-08 20:21:25 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:21:25] "GET /student HTTP/1.1" 200 -
+2026-05-08 20:21:25 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:21:25] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-08 20:23:08 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:23:08] "[32mGET /logout HTTP/1.1[0m" 302 -
+2026-05-08 20:23:08 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:23:08] "GET /login HTTP/1.1" 200 -
+2026-05-08 20:23:08 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:23:08] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-08 20:23:12 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:23:12] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-05-08 20:23:12 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:23:12] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-08 20:23:12 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:23:12] "GET /teacher HTTP/1.1" 200 -
+2026-05-08 20:23:12 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:23:12] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-08 20:23:15 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:23:15] "GET /teacher/adaptations HTTP/1.1" 200 -
+2026-05-08 20:23:15 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:23:15] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-08 20:23:19 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:23:19] "GET /teacher/projects HTTP/1.1" 200 -
+2026-05-08 20:23:19 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:23:19] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-08 20:23:19 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:23:19] "GET /teacher/reports HTTP/1.1" 200 -
+2026-05-08 20:23:19 | INFO     | werkzeug:97 - 127.0.0.1 - - [08/May/2026 20:23:19] "[36mGET /static/style.css HTTP/1.1[0m" 304 -

@@ -1,0 +1,932 @@
+2026-05-05 00:32:33 | INFO     | lms:58 - Starting LMS in web-only mode (no agents).
+2026-05-05 00:32:33 | INFO     | lms:59 - Open http://localhost:5000 in your browser.
+2026-05-05 00:32:34 | INFO     | werkzeug:97 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.2:5000
+2026-05-05 00:32:34 | INFO     | werkzeug:97 - [33mPress CTRL+C to quit[0m
+2026-05-05 00:32:34 | INFO     | werkzeug:97 -  * Restarting with stat
+2026-05-05 00:32:35 | INFO     | lms:58 - Starting LMS in web-only mode (no agents).
+2026-05-05 00:32:35 | INFO     | lms:59 - Open http://localhost:5000 in your browser.
+2026-05-05 00:32:35 | WARNING  | werkzeug:97 -  * Debugger is active!
+2026-05-05 00:32:35 | INFO     | werkzeug:97 -  * Debugger PIN: 315-217-090
+2026-05-05 00:32:35 | INFO     | werkzeug:97 - 127.0.0.1 - - [05/May/2026 00:32:35] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 00:32:35 | INFO     | werkzeug:97 - 127.0.0.1 - - [05/May/2026 00:32:35] "GET /student HTTP/1.1" 200 -
+2026-05-05 00:32:35 | INFO     | werkzeug:97 - 127.0.0.1 - - [05/May/2026 00:32:35] "GET /static/style.css HTTP/1.1" 200 -
+2026-05-05 00:32:53 | INFO     | werkzeug:97 - 127.0.0.1 - - [05/May/2026 00:32:53] "GET /student/profile HTTP/1.1" 200 -
+2026-05-05 00:32:53 | INFO     | werkzeug:97 - 127.0.0.1 - - [05/May/2026 00:32:53] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 00:32:54 | INFO     | werkzeug:97 - 127.0.0.1 - - [05/May/2026 00:32:54] "GET /student/projects HTTP/1.1" 200 -
+2026-05-05 00:32:54 | INFO     | werkzeug:97 - 127.0.0.1 - - [05/May/2026 00:32:54] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 00:32:55 | INFO     | werkzeug:97 - 127.0.0.1 - - [05/May/2026 00:32:55] "GET /student/chat HTTP/1.1" 200 -
+2026-05-05 00:32:55 | INFO     | werkzeug:97 - 127.0.0.1 - - [05/May/2026 00:32:55] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 00:32:56 | INFO     | werkzeug:97 - 127.0.0.1 - - [05/May/2026 00:32:56] "[32mGET /logout HTTP/1.1[0m" 302 -
+2026-05-05 00:32:56 | INFO     | werkzeug:97 - 127.0.0.1 - - [05/May/2026 00:32:56] "GET /login HTTP/1.1" 200 -
+2026-05-05 00:32:56 | INFO     | werkzeug:97 - 127.0.0.1 - - [05/May/2026 00:32:56] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 00:33:14 | INFO     | werkzeug:97 - 127.0.0.1 - - [05/May/2026 00:33:14] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-05-05 00:33:14 | INFO     | werkzeug:97 - 127.0.0.1 - - [05/May/2026 00:33:14] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 00:33:14 | INFO     | werkzeug:97 - 127.0.0.1 - - [05/May/2026 00:33:14] "GET /teacher HTTP/1.1" 200 -
+2026-05-05 00:33:15 | INFO     | werkzeug:97 - 127.0.0.1 - - [05/May/2026 00:33:15] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 00:33:17 | INFO     | werkzeug:97 - 127.0.0.1 - - [05/May/2026 00:33:17] "GET /teacher/student/7 HTTP/1.1" 200 -
+2026-05-05 00:33:18 | INFO     | werkzeug:97 - 127.0.0.1 - - [05/May/2026 00:33:18] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:41:54 | WARNING  | slixmpp.stringprep:114 - Using slower stringprep, consider compiling the faster cython/libidn one.
+2026-05-05 19:41:55 | INFO     | lms:73 - Flask web server started on port 5000.
+2026-05-05 19:41:55 | INFO     | lms:74 - Open http://localhost:5000 in your browser.
+2026-05-05 19:41:55 | INFO     | lms:90 - Starting SPADE agents …
+2026-05-05 19:41:56 | INFO     | werkzeug:97 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.2:5000
+2026-05-05 19:41:56 | INFO     | werkzeug:97 - [33mPress CTRL+C to quit[0m
+2026-05-05 19:42:01 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:42:01] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 19:42:01 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:42:01] "GET /login HTTP/1.1" 200 -
+2026-05-05 19:42:01 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:42:01] "GET /static/style.css HTTP/1.1" 200 -
+2026-05-05 19:42:01 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:42:01] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-05-05 19:42:07 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:42:07] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-05-05 19:42:07 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:42:07] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 19:42:07 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:42:07] "GET /teacher HTTP/1.1" 200 -
+2026-05-05 19:42:07 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:42:07] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:42:10 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:42:10] "GET /teacher/adaptations HTTP/1.1" 200 -
+2026-05-05 19:42:10 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:42:10] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:42:16 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:42:16] "[32mGET /logout HTTP/1.1[0m" 302 -
+2026-05-05 19:42:16 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:42:16] "GET /login HTTP/1.1" 200 -
+2026-05-05 19:42:16 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:42:16] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:42:22 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:42:22] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-05-05 19:42:22 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:42:22] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 19:42:22 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:42:22] "GET /student HTTP/1.1" 200 -
+2026-05-05 19:42:22 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:42:22] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:42:25 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:42:25] "GET /student/chat HTTP/1.1" 200 -
+2026-05-05 19:42:25 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:42:25] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:42:26 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:42:26] "GET /student/chat?topic_id=3 HTTP/1.1" 200 -
+2026-05-05 19:42:26 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:42:26] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:42:43 | INFO     | httpx:1025 - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-05-05 19:42:43 | WARNING  | lms.ai:395 - AI chat failed, using fallback: Error code: 401 - {'error': {'message': 'User not found.', 'code': 401}}
+2026-05-05 19:42:43 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:42:43] "[32mPOST /student/chat/send HTTP/1.1[0m" 302 -
+2026-05-05 19:42:43 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:42:43] "GET /student/chat?topic_id=3 HTTP/1.1" 200 -
+2026-05-05 19:42:43 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:42:43] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:43:20 | WARNING  | lms.agents:583 - Agent orchestrator@192.168.0.9 connect attempt 1/5 failed: Error during the connection with the server. Retrying in 2s…
+2026-05-05 19:44:03 | INFO     | lms:81 - Shutting down agents …
+2026-05-05 19:44:03 | ERROR    | lms:98 - SPADE agents failed: This event loop is already running
+2026-05-05 19:44:03 | INFO     | lms:99 - Web server continues running without agents on port 5000.
+2026-05-05 19:44:03 | INFO     | lms:100 - Restart with --web-only to suppress this, or fix the XMPP server.
+2026-05-05 19:44:08 | WARNING  | slixmpp.stringprep:114 - Using slower stringprep, consider compiling the faster cython/libidn one.
+2026-05-05 19:44:08 | INFO     | lms:73 - Flask web server started on port 5000.
+2026-05-05 19:44:08 | INFO     | lms:74 - Open http://localhost:5000 in your browser.
+2026-05-05 19:44:08 | INFO     | lms:90 - Starting SPADE agents …
+2026-05-05 19:44:09 | INFO     | werkzeug:97 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.2:5000
+2026-05-05 19:44:09 | INFO     | werkzeug:97 - [33mPress CTRL+C to quit[0m
+2026-05-05 19:44:10 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:44:10] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 19:44:10 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:44:10] "GET /student HTTP/1.1" 200 -
+2026-05-05 19:44:10 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:44:10] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:44:23 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:44:23] "GET /student/progress HTTP/1.1" 200 -
+2026-05-05 19:44:23 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:44:23] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:44:23 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:44:23] "GET /student/chat HTTP/1.1" 200 -
+2026-05-05 19:44:23 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:44:23] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:44:25 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:44:25] "GET /student/chat?topic_id=3 HTTP/1.1" 200 -
+2026-05-05 19:44:25 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:44:25] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:44:35 | INFO     | httpx:1025 - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-05 19:44:43 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:44:43] "[32mPOST /student/chat/send HTTP/1.1[0m" 302 -
+2026-05-05 19:44:43 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:44:43] "GET /student/chat?topic_id=3 HTTP/1.1" 200 -
+2026-05-05 19:44:43 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:44:43] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:45:33 | WARNING  | lms.agents:583 - Agent orchestrator@192.168.0.9 connect attempt 1/5 failed: Error during the connection with the server. Retrying in 2s…
+2026-05-05 19:46:28 | WARNING  | lms.agents:583 - Agent orchestrator@192.168.0.9 connect attempt 2/5 failed: Error during the connection with the server. Retrying in 4s…
+2026-05-05 19:47:00 | WARNING  | lms.agents:583 - Agent orchestrator@192.168.0.9 connect attempt 3/5 failed: Error during the connection with the server. Retrying in 8s…
+2026-05-05 19:47:23 | WARNING  | lms.agents:583 - Agent orchestrator@192.168.0.9 connect attempt 4/5 failed: Error during the connection with the server. Retrying in 16s…
+2026-05-05 19:47:55 | ERROR    | lms.agents:580 - Agent orchestrator@192.168.0.9 failed after 5 attempts: Error during the connection with the server
+2026-05-05 19:47:55 | ERROR    | lms:98 - SPADE agents failed: Error during the connection with the server
+2026-05-05 19:47:55 | INFO     | lms:99 - Web server continues running without agents on port 5000.
+2026-05-05 19:47:55 | INFO     | lms:100 - Restart with --web-only to suppress this, or fix the XMPP server.
+2026-05-05 19:48:44 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:48:44] "GET /student/projects HTTP/1.1" 200 -
+2026-05-05 19:48:44 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:48:44] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:48:45 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:48:45] "GET /student/profile HTTP/1.1" 200 -
+2026-05-05 19:48:45 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:48:45] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:48:45 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:48:45] "GET /student/chat HTTP/1.1" 200 -
+2026-05-05 19:48:45 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:48:45] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:48:47 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:48:47] "GET /student/chat?topic_id=4 HTTP/1.1" 200 -
+2026-05-05 19:48:47 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:48:47] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:48:54 | INFO     | openai._base_client:1071 - Retrying request to /chat/completions in 0.468163 seconds
+2026-05-05 19:48:58 | INFO     | httpx:1025 - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-05 19:48:58 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:48:58] "[32mPOST /student/chat/send HTTP/1.1[0m" 302 -
+2026-05-05 19:48:58 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:48:58] "GET /student/chat?topic_id=4 HTTP/1.1" 200 -
+2026-05-05 19:48:58 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:48:58] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:49:16 | INFO     | openai._base_client:1071 - Retrying request to /chat/completions in 0.499140 seconds
+2026-05-05 19:49:18 | INFO     | httpx:1025 - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-05 19:50:01 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:50:01] "GET /student/chat?topic_id=4 HTTP/1.1" 200 -
+2026-05-05 19:50:01 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:50:01] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:50:02 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:50:02] "GET /student/chat?topic_id=4 HTTP/1.1" 200 -
+2026-05-05 19:50:02 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:50:02] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:50:14 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:50:14] "[32mPOST /student/chat/send HTTP/1.1[0m" 302 -
+2026-05-05 19:50:24 | INFO     | httpx:1025 - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-05 19:50:36 | ERROR    | app:1744 - Exception on /student/chat/send [POST]
+Traceback (most recent call last):
+  File "C:\Users\bonzo\PycharmProjects\Bonzo2241\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\bonzo\PycharmProjects\Bonzo2241\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: database is locked
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\bonzo\PycharmProjects\Bonzo2241\.venv\Lib\site-packages\flask\app.py", line 2529, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\bonzo\PycharmProjects\Bonzo2241\.venv\Lib\site-packages\flask\app.py", line 1825, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\bonzo\PycharmProjects\Bonzo2241\.venv\Lib\site-packages\flask\app.py", line 1823, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\bonzo\PycharmProjects\Bonzo2241\.venv\Lib\site-packages\flask\app.py", line 1799, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\bonzo\PycharmProjects\MAS VKR codex last\app.py", line 617, in wrapper
+    return f(*args, **kwargs)
+  File "C:\Users\bonzo\PycharmProjects\MAS VKR codex last\app.py", line 1071, in student_chat_send
+    .all()
+     ~~~^^
+  File "C:\Users\bonzo\PycharmProjects\Bonzo2241\.venv\Lib\site-packages\sqlalchemy\orm\query.py", line 2704, in all
+    return self._iter().all()  # type: ignore
+           ~~~~~~~~~~^^
+  File "C:\Users\bonzo\PycharmProjects\Bonzo2241\.venv\Lib\site-packages\sqlalchemy\orm\query.py", line 2858, in _iter
+    result: Union[ScalarResult[_T], Result[_T]] = self.session.execute(
+                                                  ~~~~~~~~~~~~~~~~~~~~^
+        statement,
+        ^^^^^^^^^^
+        params,
+        ^^^^^^^
+        execution_options={"_sa_orm_load_options": self.load_options},
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\bonzo\PycharmProjects\Bonzo2241\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2365, in execute
+    return self._execute_internal(
+           ~~~~~~~~~~~~~~~~~~~~~~^
+        statement,
+        ^^^^^^^^^^
+    ...<4 lines>...
+        _add_event=_add_event,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\bonzo\PycharmProjects\Bonzo2241\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2230, in _execute_internal
+    ) = compile_state_cls.orm_pre_session_exec(
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self,
+        ^^^^^
+    ...<4 lines>...
+        False,
+        ^^^^^^
+    )
+    ^
+  File "C:\Users\bonzo\PycharmProjects\Bonzo2241\.venv\Lib\site-packages\sqlalchemy\orm\context.py", line 577, in orm_pre_session_exec
+    session._autoflush()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\bonzo\PycharmProjects\Bonzo2241\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 3065, in _autoflush
+    raise e.with_traceback(sys.exc_info()[2])
+  File "C:\Users\bonzo\PycharmProjects\Bonzo2241\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 3054, in _autoflush
+    self.flush()
+    ~~~~~~~~~~^^
+  File "C:\Users\bonzo\PycharmProjects\Bonzo2241\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4353, in flush
+    self._flush(objects)
+    ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\bonzo\PycharmProjects\Bonzo2241\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4488, in _flush
+    with util.safe_reraise():
+         ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\bonzo\PycharmProjects\Bonzo2241\.venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\bonzo\PycharmProjects\Bonzo2241\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4449, in _flush
+    flush_context.execute()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\bonzo\PycharmProjects\Bonzo2241\.venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 466, in execute
+    rec.execute(self)
+    ~~~~~~~~~~~^^^^^^
+  File "C:\Users\bonzo\PycharmProjects\Bonzo2241\.venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.mapper,
+        ^^^^^^^^^^^^
+        uow.states_for_mapper_hierarchy(self.mapper, False, False),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        uow,
+        ^^^^
+    )
+    ^
+  File "C:\Users\bonzo\PycharmProjects\Bonzo2241\.venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        base_mapper,
+        ^^^^^^^^^^^^
+    ...<3 lines>...
+        insert,
+        ^^^^^^^
+    )
+    ^
+  File "C:\Users\bonzo\PycharmProjects\Bonzo2241\.venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+        statement,
+        params,
+        execution_options=execution_options,
+    )
+  File "C:\Users\bonzo\PycharmProjects\Bonzo2241\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1416, in execute
+    return meth(
+        self,
+        distilled_parameters,
+        execution_options or NO_OPTIONS,
+    )
+  File "C:\Users\bonzo\PycharmProjects\Bonzo2241\.venv\Lib\site-packages\sqlalchemy\sql\elements.py", line 523, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self, distilled_params, execution_options
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\bonzo\PycharmProjects\Bonzo2241\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1638, in _execute_clauseelement
+    ret = self._execute_context(
+        dialect,
+    ...<8 lines>...
+        cache_hit=cache_hit,
+    )
+  File "C:\Users\bonzo\PycharmProjects\Bonzo2241\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1843, in _execute_context
+    return self._exec_single_context(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        dialect, context, statement, parameters
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\bonzo\PycharmProjects\Bonzo2241\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1983, in _exec_single_context
+    self._handle_dbapi_exception(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        e, str_statement, effective_parameters, cursor, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\bonzo\PycharmProjects\Bonzo2241\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2352, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\bonzo\PycharmProjects\Bonzo2241\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\bonzo\PycharmProjects\Bonzo2241\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 945, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlalchemy.exc.OperationalError: (raised as a result of Query-invoked autoflush; consider using a session.no_autoflush block if this flush is occurring prematurely)
+(sqlite3.OperationalError) database is locked
+[SQL: INSERT INTO chat_messages (student_id, topic_id, role, content, created_at) VALUES (?, ?, ?, ?, ?)]
+[parameters: (3, 4, 'user', 'какие виды алгоритмов бывают?', '2026-05-05 16:50:06.813535')]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-05 19:50:39 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:50:39] "[35m[1mPOST /student/chat/send HTTP/1.1[0m" 500 -
+2026-05-05 19:50:41 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:50:41] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 19:50:41 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:50:41] "GET /student HTTP/1.1" 200 -
+2026-05-05 19:50:41 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:50:41] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:51:37 | WARNING  | slixmpp.stringprep:114 - Using slower stringprep, consider compiling the faster cython/libidn one.
+2026-05-05 19:51:37 | INFO     | lms:73 - Flask web server started on port 5000.
+2026-05-05 19:51:37 | INFO     | lms:74 - Open http://localhost:5000 in your browser.
+2026-05-05 19:51:37 | INFO     | lms:90 - Starting SPADE agents …
+2026-05-05 19:51:38 | INFO     | werkzeug:97 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.2:5000
+2026-05-05 19:51:38 | INFO     | werkzeug:97 - [33mPress CTRL+C to quit[0m
+2026-05-05 19:51:39 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:51:39] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 19:51:39 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:51:39] "GET /student HTTP/1.1" 200 -
+2026-05-05 19:51:39 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:51:39] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:51:42 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:51:42] "GET /student/chat HTTP/1.1" 200 -
+2026-05-05 19:51:42 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:51:42] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:52:04 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:52:04] "GET /student/chat?topic_id=4 HTTP/1.1" 200 -
+2026-05-05 19:52:04 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:52:04] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:52:05 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:52:05] "GET /student/chat?topic_id=3 HTTP/1.1" 200 -
+2026-05-05 19:52:05 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:52:05] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:52:06 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:52:06] "GET /student/chat?topic_id=1 HTTP/1.1" 200 -
+2026-05-05 19:52:06 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:52:06] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:52:06 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:52:06] "GET /student/chat?topic_id=2 HTTP/1.1" 200 -
+2026-05-05 19:52:06 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:52:06] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:52:07 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:52:07] "GET /student/chat?topic_id=1 HTTP/1.1" 200 -
+2026-05-05 19:52:07 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:52:07] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:52:07 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:52:07] "GET /student/chat?topic_id=2 HTTP/1.1" 200 -
+2026-05-05 19:52:07 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:52:07] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:52:12 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:52:12] "GET /student/chat?topic_id=1 HTTP/1.1" 200 -
+2026-05-05 19:52:12 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:52:12] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:52:27 | INFO     | httpx:1025 - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-05 19:52:30 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:52:30] "[32mPOST /student/chat/send HTTP/1.1[0m" 302 -
+2026-05-05 19:52:30 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:52:30] "GET /student/chat?topic_id=1 HTTP/1.1" 200 -
+2026-05-05 19:52:30 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:52:30] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:53:02 | WARNING  | lms.agents:583 - Agent orchestrator@192.168.0.9 connect attempt 1/5 failed: Error during the connection with the server. Retrying in 2s…
+2026-05-05 19:53:57 | WARNING  | lms.agents:583 - Agent orchestrator@192.168.0.9 connect attempt 2/5 failed: Error during the connection with the server. Retrying in 4s…
+2026-05-05 19:54:19 | INFO     | httpx:1025 - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-05 19:54:23 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:54:23] "[32mPOST /student/chat/send HTTP/1.1[0m" 302 -
+2026-05-05 19:54:23 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:54:23] "GET /student/chat?topic_id=1 HTTP/1.1" 200 -
+2026-05-05 19:54:23 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:54:23] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:54:29 | WARNING  | lms.agents:583 - Agent orchestrator@192.168.0.9 connect attempt 3/5 failed: Error during the connection with the server. Retrying in 8s…
+2026-05-05 19:54:52 | WARNING  | lms.agents:583 - Agent orchestrator@192.168.0.9 connect attempt 4/5 failed: Error during the connection with the server. Retrying in 16s…
+2026-05-05 19:55:24 | ERROR    | lms.agents:580 - Agent orchestrator@192.168.0.9 failed after 5 attempts: Error during the connection with the server
+2026-05-05 19:55:24 | ERROR    | lms:98 - SPADE agents failed: Error during the connection with the server
+2026-05-05 19:55:24 | INFO     | lms:99 - Web server continues running without agents on port 5000.
+2026-05-05 19:55:24 | INFO     | lms:100 - Restart with --web-only to suppress this, or fix the XMPP server.
+2026-05-05 19:56:07 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:56:07] "[32mGET /logout HTTP/1.1[0m" 302 -
+2026-05-05 19:56:07 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:56:07] "GET /login HTTP/1.1" 200 -
+2026-05-05 19:56:07 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:56:07] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:56:43 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:56:43] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-05-05 19:56:43 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:56:43] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 19:56:43 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:56:43] "GET /student HTTP/1.1" 200 -
+2026-05-05 19:56:43 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:56:43] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:56:48 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:56:48] "[32mGET /logout HTTP/1.1[0m" 302 -
+2026-05-05 19:56:48 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:56:48] "GET /login HTTP/1.1" 200 -
+2026-05-05 19:56:48 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:56:48] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:56:51 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:56:51] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-05-05 19:56:51 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:56:51] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 19:56:51 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:56:51] "GET /student HTTP/1.1" 200 -
+2026-05-05 19:56:51 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:56:51] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:56:56 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:56:56] "[32mPOST /student/recommendation/122/interact HTTP/1.1[0m" 302 -
+2026-05-05 19:56:56 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:56:56] "GET /student HTTP/1.1" 200 -
+2026-05-05 19:56:56 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:56:56] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:56:57 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:56:57] "[32mPOST /student/recommendation/94/interact HTTP/1.1[0m" 302 -
+2026-05-05 19:56:57 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:56:57] "GET /student HTTP/1.1" 200 -
+2026-05-05 19:56:57 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:56:57] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:56:58 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:56:58] "[32mPOST /student/recommendation/137/interact HTTP/1.1[0m" 302 -
+2026-05-05 19:56:58 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:56:58] "GET /student HTTP/1.1" 200 -
+2026-05-05 19:56:58 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:56:58] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:56:58 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:56:58] "[32mPOST /student/recommendation/154/interact HTTP/1.1[0m" 302 -
+2026-05-05 19:56:58 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:56:58] "GET /student HTTP/1.1" 200 -
+2026-05-05 19:56:58 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:56:58] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:57:05 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:57:05] "GET /student HTTP/1.1" 200 -
+2026-05-05 19:57:05 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:57:05] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:57:06 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:57:06] "GET /student HTTP/1.1" 200 -
+2026-05-05 19:57:06 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:57:06] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:57:06 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:57:06] "GET /student HTTP/1.1" 200 -
+2026-05-05 19:57:06 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:57:06] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:57:06 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:57:06] "GET /student HTTP/1.1" 200 -
+2026-05-05 19:57:06 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:57:06] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:57:06 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:57:06] "GET /student HTTP/1.1" 200 -
+2026-05-05 19:57:06 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:57:06] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:57:30 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:57:30] "GET /student/projects HTTP/1.1" 200 -
+2026-05-05 19:57:30 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:57:30] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:57:31 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:57:31] "GET /student HTTP/1.1" 200 -
+2026-05-05 19:57:31 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:57:31] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:57:31 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:57:31] "GET /student/progress HTTP/1.1" 200 -
+2026-05-05 19:57:31 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:57:31] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:57:41 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:57:41] "GET /student/profile HTTP/1.1" 200 -
+2026-05-05 19:57:41 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:57:41] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:58:07 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:58:07] "GET /student/chat HTTP/1.1" 200 -
+2026-05-05 19:58:07 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:58:07] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:58:08 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:58:08] "GET /student/chat?topic_id=4 HTTP/1.1" 200 -
+2026-05-05 19:58:08 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:58:08] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:58:08 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:58:08] "GET /student/chat?topic_id=3 HTTP/1.1" 200 -
+2026-05-05 19:58:08 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:58:08] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:58:10 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:58:10] "GET /student/chat?topic_id=1 HTTP/1.1" 200 -
+2026-05-05 19:58:10 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:58:10] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:58:11 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:58:11] "GET /student/chat?topic_id=2 HTTP/1.1" 200 -
+2026-05-05 19:58:11 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:58:11] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:58:11 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:58:11] "GET /student/chat?topic_id=1 HTTP/1.1" 200 -
+2026-05-05 19:58:11 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:58:11] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:58:11 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:58:11] "GET /student/chat?topic_id=3 HTTP/1.1" 200 -
+2026-05-05 19:58:11 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:58:11] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:58:13 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:58:13] "[32mGET /logout HTTP/1.1[0m" 302 -
+2026-05-05 19:58:13 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:58:13] "GET /login HTTP/1.1" 200 -
+2026-05-05 19:58:13 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:58:13] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:58:18 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:58:18] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-05-05 19:58:18 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:58:18] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 19:58:18 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:58:18] "GET /student HTTP/1.1" 200 -
+2026-05-05 19:58:18 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:58:18] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:58:21 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:58:21] "GET /student/chat HTTP/1.1" 200 -
+2026-05-05 19:58:21 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:58:21] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:58:22 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:58:22] "GET /student/chat?topic_id=4 HTTP/1.1" 200 -
+2026-05-05 19:58:22 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:58:22] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:58:23 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:58:23] "GET /student/chat?topic_id=3 HTTP/1.1" 200 -
+2026-05-05 19:58:23 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:58:23] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:58:25 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:58:25] "GET /student/chat?topic_id=1 HTTP/1.1" 200 -
+2026-05-05 19:58:25 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:58:25] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:58:32 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:58:32] "[32mGET /logout HTTP/1.1[0m" 302 -
+2026-05-05 19:58:32 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:58:32] "GET /login HTTP/1.1" 200 -
+2026-05-05 19:58:33 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:58:33] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:58:38 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:58:38] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-05-05 19:58:38 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:58:38] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 19:58:38 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:58:38] "GET /teacher HTTP/1.1" 200 -
+2026-05-05 19:58:38 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:58:38] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:59:14 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:59:14] "GET /teacher/student/7 HTTP/1.1" 200 -
+2026-05-05 19:59:14 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:59:14] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:59:44 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:59:44] "[32mGET /logout HTTP/1.1[0m" 302 -
+2026-05-05 19:59:44 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:59:44] "GET /login HTTP/1.1" 200 -
+2026-05-05 19:59:44 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:59:44] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:59:48 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:59:48] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-05-05 19:59:48 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:59:48] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 19:59:48 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:59:48] "GET /student HTTP/1.1" 200 -
+2026-05-05 19:59:48 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:59:48] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 19:59:56 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:59:56] "GET /student/project/1 HTTP/1.1" 200 -
+2026-05-05 19:59:56 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 19:59:56] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:00:22 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:00:22] "[32mGET /logout HTTP/1.1[0m" 302 -
+2026-05-05 20:00:22 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:00:22] "GET /login HTTP/1.1" 200 -
+2026-05-05 20:00:22 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:00:22] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:00:26 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:00:26] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-05-05 20:00:26 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:00:26] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:00:26 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:00:26] "GET /teacher HTTP/1.1" 200 -
+2026-05-05 20:00:26 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:00:26] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:00:37 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:00:37] "GET /teacher/project/1 HTTP/1.1" 200 -
+2026-05-05 20:00:37 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:00:37] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:01:01 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:01:01] "GET /teacher/orchestrator HTTP/1.1" 200 -
+2026-05-05 20:01:01 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:01:01] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:01:32 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:01:32] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:01:32 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:01:32] "GET /teacher HTTP/1.1" 200 -
+2026-05-05 20:01:32 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:01:32] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:01:41 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:01:41] "GET /teacher/reports HTTP/1.1" 200 -
+2026-05-05 20:01:41 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:01:41] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:02:34 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:02:34] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:02:34 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:02:34] "GET /teacher HTTP/1.1" 200 -
+2026-05-05 20:02:34 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:02:34] "GET /static/style.css HTTP/1.1" 200 -
+2026-05-05 20:03:27 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:03:27] "GET /teacher HTTP/1.1" 200 -
+2026-05-05 20:03:27 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:03:27] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:03:30 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:03:30] "[32mGET /logout HTTP/1.1[0m" 302 -
+2026-05-05 20:03:30 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:03:30] "GET /login HTTP/1.1" 200 -
+2026-05-05 20:03:30 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:03:30] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:03:36 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:03:36] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-05-05 20:03:36 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:03:36] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:03:36 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:03:36] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:03:36 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:03:36] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:03:39 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:03:39] "GET /quiz/3 HTTP/1.1" 200 -
+2026-05-05 20:03:39 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:03:39] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:05:42 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:05:42] "GET /student/chat HTTP/1.1" 200 -
+2026-05-05 20:05:42 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:05:42] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:05:43 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:05:43] "GET /student/chat?topic_id=4 HTTP/1.1" 200 -
+2026-05-05 20:05:43 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:05:43] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:05:44 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:05:44] "GET /student/chat?topic_id=3 HTTP/1.1" 200 -
+2026-05-05 20:05:44 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:05:44] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:07:38 | WARNING  | slixmpp.stringprep:114 - Using slower stringprep, consider compiling the faster cython/libidn one.
+2026-05-05 20:07:38 | INFO     | lms:73 - Flask web server started on port 5000.
+2026-05-05 20:07:38 | INFO     | lms:74 - Open http://localhost:5000 in your browser.
+2026-05-05 20:07:38 | INFO     | lms:90 - Starting SPADE agents …
+2026-05-05 20:07:39 | INFO     | werkzeug:97 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.2:5000
+2026-05-05 20:07:39 | INFO     | werkzeug:97 - [33mPress CTRL+C to quit[0m
+2026-05-05 20:07:40 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:07:40] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:07:40 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:07:40] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:07:40 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:07:40] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:07:42 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:07:42] "GET /student/chat HTTP/1.1" 200 -
+2026-05-05 20:07:42 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:07:42] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:07:43 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:07:43] "GET /student/chat?topic_id=3 HTTP/1.1" 200 -
+2026-05-05 20:07:43 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:07:43] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:07:45 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:07:45] "GET /student/chat?topic_id=4 HTTP/1.1" 200 -
+2026-05-05 20:07:45 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:07:45] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:07:52 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:07:52] "GET /student/chat?topic_id=3 HTTP/1.1" 200 -
+2026-05-05 20:07:52 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:07:52] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:07:52 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:07:52] "GET /student/chat?topic_id=1 HTTP/1.1" 200 -
+2026-05-05 20:07:52 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:07:52] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:07:53 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:07:53] "GET /student/chat?topic_id=2 HTTP/1.1" 200 -
+2026-05-05 20:07:53 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:07:53] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:07:54 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:07:54] "GET /student/chat?topic_id=1 HTTP/1.1" 200 -
+2026-05-05 20:07:54 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:07:54] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:09:03 | WARNING  | lms.agents:583 - Agent orchestrator@192.168.0.9 connect attempt 1/5 failed: Error during the connection with the server. Retrying in 2s…
+2026-05-05 20:09:25 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:09:25] "GET /student/chat HTTP/1.1" 200 -
+2026-05-05 20:09:25 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:09:25] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:09:26 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:09:26] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:09:26 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:09:26] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:09:33 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:09:33] "[32mGET /logout HTTP/1.1[0m" 302 -
+2026-05-05 20:09:33 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:09:33] "GET /login HTTP/1.1" 200 -
+2026-05-05 20:09:33 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:09:33] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:09:58 | WARNING  | lms.agents:583 - Agent orchestrator@192.168.0.9 connect attempt 2/5 failed: Error during the connection with the server. Retrying in 4s…
+2026-05-05 20:10:30 | WARNING  | lms.agents:583 - Agent orchestrator@192.168.0.9 connect attempt 3/5 failed: Error during the connection with the server. Retrying in 8s…
+2026-05-05 20:10:53 | WARNING  | lms.agents:583 - Agent orchestrator@192.168.0.9 connect attempt 4/5 failed: Error during the connection with the server. Retrying in 16s…
+2026-05-05 20:11:25 | ERROR    | lms.agents:580 - Agent orchestrator@192.168.0.9 failed after 5 attempts: Error during the connection with the server
+2026-05-05 20:11:25 | ERROR    | lms:98 - SPADE agents failed: Error during the connection with the server
+2026-05-05 20:11:25 | INFO     | lms:99 - Web server continues running without agents on port 5000.
+2026-05-05 20:11:25 | INFO     | lms:100 - Restart with --web-only to suppress this, or fix the XMPP server.
+2026-05-05 20:13:17 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:13:17] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-05-05 20:13:17 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:13:17] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:13:17 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:13:17] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:13:17 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:13:17] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:13:36 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:13:36] "[32mGET /logout HTTP/1.1[0m" 302 -
+2026-05-05 20:13:36 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:13:36] "GET /login HTTP/1.1" 200 -
+2026-05-05 20:13:36 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:13:36] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:13:43 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:13:43] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-05-05 20:13:43 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:13:43] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:13:43 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:13:43] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:13:43 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:13:43] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:14:45 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:14:45] "[32mGET /logout HTTP/1.1[0m" 302 -
+2026-05-05 20:14:45 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:14:45] "GET /login HTTP/1.1" 200 -
+2026-05-05 20:14:45 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:14:45] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:14:49 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:14:49] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-05-05 20:14:49 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:14:49] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:14:49 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:14:49] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:14:49 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:14:49] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:15:18 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:15:18] "[32mGET /logout HTTP/1.1[0m" 302 -
+2026-05-05 20:15:18 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:15:18] "GET /login HTTP/1.1" 200 -
+2026-05-05 20:15:18 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:15:18] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:15:20 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:15:20] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-05-05 20:15:20 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:15:20] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:15:20 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:15:20] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:15:21 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:15:21] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:15:28 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:15:28] "[32mGET /logout HTTP/1.1[0m" 302 -
+2026-05-05 20:15:28 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:15:28] "GET /login HTTP/1.1" 200 -
+2026-05-05 20:15:28 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:15:28] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:15:33 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:15:33] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-05-05 20:15:33 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:15:33] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:15:33 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:15:33] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:15:33 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:15:33] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:16:16 | INFO     | openai._base_client:1071 - Retrying request to /chat/completions in 0.426828 seconds
+2026-05-05 20:16:28 | INFO     | httpx:1025 - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-05 20:16:39 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:16:39] "[32mPOST /student/recommendations/generate HTTP/1.1[0m" 302 -
+2026-05-05 20:16:39 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:16:39] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:16:39 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:16:39] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:16:52 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:16:52] "[32mGET /logout HTTP/1.1[0m" 302 -
+2026-05-05 20:16:52 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:16:52] "GET /login HTTP/1.1" 200 -
+2026-05-05 20:16:52 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:16:52] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:16:57 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:16:57] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-05-05 20:16:57 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:16:57] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:16:57 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:16:57] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:16:57 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:16:57] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:19:21 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:21] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:19:21 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:21] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:19:21 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:21] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:19:30 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:30] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:19:30 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:30] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:19:30 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:30] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:19:31 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:31] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:19:31 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:31] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:19:31 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:31] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:19:42 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:42] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:19:42 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:42] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:19:42 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:42] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:19:43 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:43] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:19:43 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:43] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:19:43 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:43] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:19:44 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:44] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:19:44 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:44] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:19:44 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:44] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:19:44 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:44] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:19:44 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:44] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:19:44 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:44] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:19:45 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:45] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:19:45 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:45] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:19:45 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:45] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:19:45 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:45] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:19:45 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:45] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:19:45 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:45] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:19:45 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:45] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:19:45 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:45] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:19:45 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:45] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:19:46 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:46] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:19:46 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:46] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:19:46 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:46] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:19:46 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:46] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:19:46 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:46] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:19:46 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:46] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:19:46 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:46] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:19:46 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:46] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:19:46 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:46] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:19:46 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:46] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:19:46 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:46] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:19:46 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:46] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:19:47 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:47] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:19:47 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:47] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:19:47 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:47] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:19:47 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:47] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:19:47 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:47] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:19:47 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:47] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:19:47 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:47] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:19:47 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:47] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:19:47 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:47] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:19:47 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:47] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:19:47 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:47] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:19:47 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:47] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:19:47 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:47] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:19:47 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:47] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:19:48 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:19:48] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:20:20 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:20:20] "GET /student/profile HTTP/1.1" 200 -
+2026-05-05 20:20:20 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:20:20] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:20:40 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:20:40] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:20:40 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:20:40] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:20:40 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:20:40] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:20:42 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:20:42] "[32mPOST /student/recommendation/153/interact HTTP/1.1[0m" 302 -
+2026-05-05 20:20:42 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:20:42] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:20:42 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:20:42] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:20:44 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:20:44] "[32mPOST /student/recommendation/152/interact HTTP/1.1[0m" 302 -
+2026-05-05 20:20:44 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:20:44] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:20:44 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:20:44] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:20:45 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:20:45] "[32mPOST /student/recommendation/151/interact HTTP/1.1[0m" 302 -
+2026-05-05 20:20:45 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:20:45] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:20:45 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:20:45] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:20:46 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:20:46] "[32mPOST /student/recommendation/150/interact HTTP/1.1[0m" 302 -
+2026-05-05 20:20:46 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:20:46] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:20:46 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:20:46] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:20:46 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:20:46] "[32mPOST /student/recommendation/136/interact HTTP/1.1[0m" 302 -
+2026-05-05 20:20:46 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:20:46] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:20:46 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:20:46] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:20:47 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:20:47] "[32mPOST /student/recommendation/135/interact HTTP/1.1[0m" 302 -
+2026-05-05 20:20:47 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:20:47] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:20:47 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:20:47] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:20:48 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:20:48] "[32mPOST /student/recommendation/134/interact HTTP/1.1[0m" 302 -
+2026-05-05 20:20:48 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:20:48] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:20:48 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:20:48] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:20:49 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:20:49] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:20:49 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:20:49] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:20:51 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:20:51] "[32mPOST /student/recommendation/133/interact HTTP/1.1[0m" 302 -
+2026-05-05 20:20:51 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:20:51] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:20:51 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:20:51] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:20:53 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:20:53] "[32mPOST /student/recommendation/110/interact HTTP/1.1[0m" 302 -
+2026-05-05 20:20:53 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:20:53] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:20:53 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:20:53] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:20:54 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:20:54] "[32mPOST /student/recommendation/121/interact HTTP/1.1[0m" 302 -
+2026-05-05 20:20:54 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:20:54] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:20:54 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:20:54] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:20:56 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:20:56] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:20:56 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:20:56] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:20:58 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:20:58] "GET /student/progress HTTP/1.1" 200 -
+2026-05-05 20:20:58 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:20:58] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:20:58 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:20:58] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:20:58 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:20:58] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:20:59 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:20:59] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:20:59 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:20:59] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:20:59 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:20:59] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:21:04 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:21:04] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:21:04 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:21:04] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:21:05 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:21:05] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:21:05 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:21:05] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:21:05 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:21:05] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:21:05 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:21:05] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:21:05 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:21:05] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:21:05 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:21:05] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:21:06 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:21:06] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:21:06 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:21:06] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:21:06 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:21:06] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:21:06 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:21:06] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:21:06 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:21:06] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:21:06 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:21:06] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:21:06 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:21:06] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:21:06 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:21:06] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:21:10 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:21:10] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:21:10 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:21:10] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:21:10 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:21:10] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:21:10 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:21:10] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:24:10 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:10] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:24:10 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:10] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:24:10 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:10] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:24:11 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:11] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:24:11 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:11] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:24:11 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:11] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:24:11 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:11] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:24:11 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:11] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:24:11 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:11] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:24:11 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:11] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:24:11 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:11] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:24:11 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:11] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:24:11 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:11] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:24:11 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:11] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:24:11 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:11] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:24:12 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:12] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:24:12 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:12] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:24:12 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:12] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:24:12 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:12] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:24:12 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:12] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:24:12 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:12] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:24:12 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:12] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:24:12 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:12] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:24:12 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:12] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:24:12 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:12] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:24:12 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:12] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:24:12 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:12] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:24:12 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:12] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:24:12 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:12] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:24:12 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:12] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:24:12 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:12] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:24:12 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:12] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:24:12 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:12] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:24:13 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:13] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:24:13 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:13] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:24:13 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:13] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:24:14 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:14] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:24:14 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:14] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:24:14 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:14] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:24:14 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:14] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:24:14 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:14] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:24:14 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:14] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:24:15 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:15] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:24:15 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:15] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:24:15 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:15] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:24:16 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:16] "GET /student/profile HTTP/1.1" 200 -
+2026-05-05 20:24:16 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:16] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:24:17 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:17] "GET /student/projects HTTP/1.1" 200 -
+2026-05-05 20:24:17 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:17] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:24:17 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:17] "GET /student/chat HTTP/1.1" 200 -
+2026-05-05 20:24:17 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:17] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:24:18 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:18] "GET /student/chat HTTP/1.1" 200 -
+2026-05-05 20:24:18 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:18] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:24:18 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:18] "GET /student/progress HTTP/1.1" 200 -
+2026-05-05 20:24:18 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:18] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:24:18 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:18] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:24:19 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:19] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:24:19 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:19] "GET /student/progress HTTP/1.1" 200 -
+2026-05-05 20:24:19 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:19] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:24:21 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:21] "GET /student/projects HTTP/1.1" 200 -
+2026-05-05 20:24:21 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:21] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:24:21 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:21] "GET /student/profile HTTP/1.1" 200 -
+2026-05-05 20:24:21 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:21] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:24:29 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:29] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:24:29 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:29] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:24:32 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:32] "GET /quiz/4 HTTP/1.1" 200 -
+2026-05-05 20:24:32 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:32] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:24:44 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:44] "POST /quiz/4 HTTP/1.1" 200 -
+2026-05-05 20:24:44 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:44] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:24:46 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:46] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:24:46 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:46] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:24:50 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:50] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:24:50 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:24:50] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:31:38 | WARNING  | slixmpp.stringprep:114 - Using slower stringprep, consider compiling the faster cython/libidn one.
+2026-05-05 20:31:38 | INFO     | lms:73 - Flask web server started on port 5000.
+2026-05-05 20:31:38 | INFO     | lms:74 - Open http://localhost:5000 in your browser.
+2026-05-05 20:31:38 | INFO     | lms:90 - Starting SPADE agents …
+2026-05-05 20:31:40 | INFO     | werkzeug:97 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.2:5000
+2026-05-05 20:31:40 | INFO     | werkzeug:97 - [33mPress CTRL+C to quit[0m
+2026-05-05 20:31:41 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:31:41] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:31:41 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:31:41] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:31:41 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:31:41] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:31:53 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:31:53] "GET /student/progress HTTP/1.1" 200 -
+2026-05-05 20:31:53 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:31:53] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:31:53 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:31:53] "GET /student/chat HTTP/1.1" 200 -
+2026-05-05 20:31:53 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:31:53] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:31:54 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:31:54] "GET /student/projects HTTP/1.1" 200 -
+2026-05-05 20:31:54 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:31:54] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:31:54 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:31:54] "GET /student/profile HTTP/1.1" 200 -
+2026-05-05 20:31:54 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:31:54] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:31:56 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:31:56] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:31:56 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:31:56] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:31:56 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:31:56] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:31:57 | INFO     | httpx:1025 - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-05 20:31:59 | INFO     | httpx:1025 - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-05 20:32:01 | WARNING  | lms.ai:89 - AI recommendation failed, using fallback: LLM returned empty content (content is None)
+2026-05-05 20:32:05 | INFO     | httpx:1025 - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-05 20:32:18 | INFO     | httpx:1025 - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-05 20:32:18 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:32:18] "[32mGET /logout HTTP/1.1[0m" 302 -
+2026-05-05 20:32:18 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:32:18] "GET /login HTTP/1.1" 200 -
+2026-05-05 20:32:18 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:32:18] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:32:19 | INFO     | httpx:1025 - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-05 20:32:20 | INFO     | httpx:1025 - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-05 20:32:27 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:32:27] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-05-05 20:32:27 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:32:27] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:32:27 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:32:27] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:32:27 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:32:27] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:32:33 | INFO     | httpx:1025 - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-05 20:32:33 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:32:33] "[32mPOST /student/recommendations/generate HTTP/1.1[0m" 302 -
+2026-05-05 20:32:33 | INFO     | httpx:1025 - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-05 20:32:34 | INFO     | openai._base_client:1071 - Retrying request to /chat/completions in 0.459582 seconds
+2026-05-05 20:32:35 | INFO     | httpx:1025 - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-05 20:32:36 | WARNING  | lms.ai:89 - AI recommendation failed, using fallback: LLM returned empty content (content is None)
+2026-05-05 20:32:36 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:32:36] "[32mPOST /student/recommendations/generate HTTP/1.1[0m" 302 -
+2026-05-05 20:32:39 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:32:39] "[32mPOST /student/recommendations/generate HTTP/1.1[0m" 302 -
+2026-05-05 20:32:39 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:32:39] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:32:39 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:32:39] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:33:03 | WARNING  | lms.agents:583 - Agent orchestrator@192.168.0.9 connect attempt 1/5 failed: Error during the connection with the server. Retrying in 2s…
+2026-05-05 20:34:08 | WARNING  | slixmpp.stringprep:114 - Using slower stringprep, consider compiling the faster cython/libidn one.
+2026-05-05 20:34:08 | INFO     | lms:73 - Flask web server started on port 5000.
+2026-05-05 20:34:08 | INFO     | lms:74 - Open http://localhost:5000 in your browser.
+2026-05-05 20:34:08 | INFO     | lms:90 - Starting SPADE agents …
+2026-05-05 20:34:09 | INFO     | werkzeug:97 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.2:5000
+2026-05-05 20:34:09 | INFO     | werkzeug:97 - [33mPress CTRL+C to quit[0m
+2026-05-05 20:34:11 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:34:11] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:34:11 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:34:11] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:34:11 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:34:11] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:34:15 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:34:15] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:34:15 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:34:15] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:34:26 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:34:26] "[32mGET /logout HTTP/1.1[0m" 302 -
+2026-05-05 20:34:26 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:34:26] "GET /login HTTP/1.1" 200 -
+2026-05-05 20:34:26 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:34:26] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:34:33 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:34:33] "POST /login HTTP/1.1" 200 -
+2026-05-05 20:34:33 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:34:33] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:34:38 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:34:38] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-05-05 20:34:38 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:34:38] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:34:38 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:34:38] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:34:38 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:34:38] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:35:22 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:35:22] "[32mGET /logout HTTP/1.1[0m" 302 -
+2026-05-05 20:35:22 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:35:22] "GET /login HTTP/1.1" 200 -
+2026-05-05 20:35:22 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:35:22] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:35:27 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:35:27] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-05-05 20:35:27 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:35:27] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:35:27 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:35:27] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:35:27 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:35:27] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:35:33 | WARNING  | lms.agents:583 - Agent orchestrator@192.168.0.9 connect attempt 1/5 failed: Error during the connection with the server. Retrying in 2s…
+2026-05-05 20:35:33 | INFO     | httpx:1025 - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-05 20:35:38 | WARNING  | lms.ai:89 - AI recommendation failed, using fallback: LLM returned empty content (content is None)
+2026-05-05 20:35:38 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:35:38] "[32mPOST /student/recommendations/generate HTTP/1.1[0m" 302 -
+2026-05-05 20:35:38 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:35:38] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:35:38 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:35:38] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:35:54 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:35:54] "GET /topic/4 HTTP/1.1" 200 -
+2026-05-05 20:35:54 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:35:54] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:35:55 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:35:55] "GET /quiz/4 HTTP/1.1" 200 -
+2026-05-05 20:35:55 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:35:55] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:35:57 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:35:57] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:35:57 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:35:57] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:35:57 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:35:57] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:36:28 | WARNING  | lms.agents:583 - Agent orchestrator@192.168.0.9 connect attempt 2/5 failed: Error during the connection with the server. Retrying in 4s…
+2026-05-05 20:37:00 | WARNING  | lms.agents:583 - Agent orchestrator@192.168.0.9 connect attempt 3/5 failed: Error during the connection with the server. Retrying in 8s…
+2026-05-05 20:37:23 | WARNING  | lms.agents:583 - Agent orchestrator@192.168.0.9 connect attempt 4/5 failed: Error during the connection with the server. Retrying in 16s…
+2026-05-05 20:37:55 | ERROR    | lms.agents:580 - Agent orchestrator@192.168.0.9 failed after 5 attempts: Error during the connection with the server
+2026-05-05 20:37:55 | ERROR    | lms:98 - SPADE agents failed: Error during the connection with the server
+2026-05-05 20:37:55 | INFO     | lms:99 - Web server continues running without agents on port 5000.
+2026-05-05 20:37:55 | INFO     | lms:100 - Restart with --web-only to suppress this, or fix the XMPP server.
+2026-05-05 20:38:16 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:38:16] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:38:16 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:38:16] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:38:17 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:38:17] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:38:17 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:38:17] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:38:19 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:38:19] "[32mGET /logout HTTP/1.1[0m" 302 -
+2026-05-05 20:38:19 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:38:19] "GET /login HTTP/1.1" 200 -
+2026-05-05 20:38:19 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:38:19] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:38:25 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:38:25] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-05-05 20:38:25 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:38:25] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:38:25 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:38:25] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:38:25 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:38:25] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:43:00 | WARNING  | slixmpp.stringprep:114 - Using slower stringprep, consider compiling the faster cython/libidn one.
+2026-05-05 20:43:00 | INFO     | lms:73 - Flask web server started on port 5000.
+2026-05-05 20:43:00 | INFO     | lms:74 - Open http://localhost:5000 in your browser.
+2026-05-05 20:43:00 | INFO     | lms:90 - Starting SPADE agents …
+2026-05-05 20:43:01 | INFO     | werkzeug:97 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.2:5000
+2026-05-05 20:43:01 | INFO     | werkzeug:97 - [33mPress CTRL+C to quit[0m
+2026-05-05 20:43:02 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:43:02] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:43:03 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:43:03] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:43:03 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:43:03] "GET /static/style.css HTTP/1.1" 200 -
+2026-05-05 20:43:07 | INFO     | openai._base_client:1071 - Retrying request to /chat/completions in 0.430288 seconds
+2026-05-05 20:43:09 | INFO     | openai._base_client:1071 - Retrying request to /chat/completions in 0.764427 seconds
+2026-05-05 20:43:10 | WARNING  | lms.ai:109 - AI recommendation failed, using fallback: Connection error.
+2026-05-05 20:43:12 | INFO     | openai._base_client:1071 - Retrying request to /chat/completions in 0.479296 seconds
+2026-05-05 20:43:13 | INFO     | openai._base_client:1071 - Retrying request to /chat/completions in 0.765755 seconds
+2026-05-05 20:43:16 | INFO     | httpx:1025 - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-05 20:43:17 | WARNING  | lms.ai:109 - AI recommendation failed, using fallback: LLM returned empty content (content is None)
+2026-05-05 20:43:20 | INFO     | httpx:1025 - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-05 20:43:23 | WARNING  | lms.ai:109 - AI recommendation failed, using fallback: LLM returned empty content (content is None)
+2026-05-05 20:43:24 | INFO     | httpx:1025 - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-05 20:43:28 | WARNING  | lms.ai:109 - AI recommendation failed, using fallback: LLM returned empty content (content is None)
+2026-05-05 20:43:28 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:43:28] "[32mPOST /student/recommendations/generate HTTP/1.1[0m" 302 -
+2026-05-05 20:43:28 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:43:28] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:43:28 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:43:28] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:43:40 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:43:40] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:43:40 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:43:40] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:43:41 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:43:41] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:43:41 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:43:41] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:44:25 | WARNING  | lms.agents:583 - Agent orchestrator@192.168.0.9 connect attempt 1/5 failed: Error during the connection with the server. Retrying in 2s…
+2026-05-05 20:44:44 | INFO     | openai._base_client:1071 - Retrying request to /chat/completions in 0.385281 seconds
+2026-05-05 20:44:46 | INFO     | openai._base_client:1071 - Retrying request to /chat/completions in 0.953204 seconds
+2026-05-05 20:44:48 | WARNING  | lms.ai:109 - AI recommendation failed, using fallback: Connection error.
+2026-05-05 20:44:50 | INFO     | httpx:1025 - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-05 20:44:52 | WARNING  | lms.ai:109 - AI recommendation failed, using fallback: name 're' is not defined
+2026-05-05 20:44:55 | INFO     | httpx:1025 - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-05 20:45:11 | WARNING  | lms.ai:109 - AI recommendation failed, using fallback: name 're' is not defined
+2026-05-05 20:45:12 | INFO     | httpx:1025 - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-05 20:45:20 | WARNING  | lms.agents:583 - Agent orchestrator@192.168.0.9 connect attempt 2/5 failed: Error during the connection with the server. Retrying in 4s…
+2026-05-05 20:45:22 | WARNING  | lms.ai:109 - AI recommendation failed, using fallback: LLM returned empty content (content is None)
+2026-05-05 20:45:22 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:45:22] "[32mPOST /student/recommendations/generate HTTP/1.1[0m" 302 -
+2026-05-05 20:45:22 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:45:22] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:45:22 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:45:22] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:45:52 | WARNING  | lms.agents:583 - Agent orchestrator@192.168.0.9 connect attempt 3/5 failed: Error during the connection with the server. Retrying in 8s…
+2026-05-05 20:46:15 | WARNING  | lms.agents:583 - Agent orchestrator@192.168.0.9 connect attempt 4/5 failed: Error during the connection with the server. Retrying in 16s…
+2026-05-05 20:46:47 | ERROR    | lms.agents:580 - Agent orchestrator@192.168.0.9 failed after 5 attempts: Error during the connection with the server
+2026-05-05 20:46:47 | ERROR    | lms:98 - SPADE agents failed: Error during the connection with the server
+2026-05-05 20:46:47 | INFO     | lms:99 - Web server continues running without agents on port 5000.
+2026-05-05 20:46:47 | INFO     | lms:100 - Restart with --web-only to suppress this, or fix the XMPP server.
+2026-05-05 20:51:54 | WARNING  | slixmpp.stringprep:114 - Using slower stringprep, consider compiling the faster cython/libidn one.
+2026-05-05 20:51:54 | INFO     | lms:73 - Flask web server started on port 5000.
+2026-05-05 20:51:54 | INFO     | lms:74 - Open http://localhost:5000 in your browser.
+2026-05-05 20:51:54 | INFO     | lms:90 - Starting SPADE agents …
+2026-05-05 20:51:56 | INFO     | werkzeug:97 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.2:5000
+2026-05-05 20:51:56 | INFO     | werkzeug:97 - [33mPress CTRL+C to quit[0m
+2026-05-05 20:51:57 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:51:57] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:51:57 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:51:57] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:51:57 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:51:57] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:52:04 | INFO     | httpx:1025 - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-05 20:52:06 | WARNING  | lms.ai:103 - AI summary recommendation failed, using fallback: name 're' is not defined
+2026-05-05 20:52:06 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:52:06] "[32mPOST /student/recommendations/generate HTTP/1.1[0m" 302 -
+2026-05-05 20:52:06 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:52:06] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:52:06 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:52:06] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:52:21 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:52:21] "[32mGET /logout HTTP/1.1[0m" 302 -
+2026-05-05 20:52:21 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:52:21] "GET /login HTTP/1.1" 200 -
+2026-05-05 20:52:21 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:52:21] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:52:25 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:52:25] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-05-05 20:52:25 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:52:25] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-05 20:52:25 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:52:25] "GET /student HTTP/1.1" 200 -
+2026-05-05 20:52:25 | INFO     | werkzeug:97 - 192.168.0.2 - - [05/May/2026 20:52:25] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-05-05 20:53:20 | WARNING  | lms.agents:583 - Agent orchestrator@192.168.0.9 connect attempt 1/5 failed: Error during the connection with the server. Retrying in 2s…
+2026-05-05 20:54:15 | WARNING  | lms.agents:583 - Agent orchestrator@192.168.0.9 connect attempt 2/5 failed: Error during the connection with the server. Retrying in 4s…
+2026-05-05 20:54:47 | WARNING  | lms.agents:583 - Agent orchestrator@192.168.0.9 connect attempt 3/5 failed: Error during the connection with the server. Retrying in 8s…
+2026-05-05 20:55:10 | WARNING  | lms.agents:583 - Agent orchestrator@192.168.0.9 connect attempt 4/5 failed: Error during the connection with the server. Retrying in 16s…
+2026-05-05 20:55:42 | ERROR    | lms.agents:580 - Agent orchestrator@192.168.0.9 failed after 5 attempts: Error during the connection with the server
+2026-05-05 20:55:42 | ERROR    | lms:98 - SPADE agents failed: Error during the connection with the server
+2026-05-05 20:55:42 | INFO     | lms:99 - Web server continues running without agents on port 5000.
+2026-05-05 20:55:42 | INFO     | lms:100 - Restart with --web-only to suppress this, or fix the XMPP server.
